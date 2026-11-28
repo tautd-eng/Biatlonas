@@ -2281,7 +2281,16 @@
      "bib": 109
     }
    ],
-   "favorites": [],
+   "favorites": [
+    "Campbell WRIGHT",
+    "Sturla Holm LAEGREID",
+    "Eric PERROT",
+    "Vetle Sjaastad CHRISTIANSEN",
+    "Justus STRELOW",
+    "Johan-Olav Smoerdal BOTN",
+    "Quentin FILLON MAILLET",
+    "Tommaso GIACOMEL"
+   ],
    "result": [],
    "ibu": "BT2627SWRLCP01SMSP"
   },
@@ -2803,7 +2812,16 @@
      "bib": 102
     }
    ],
-   "favorites": [],
+   "favorites": [
+    "Elvira OEBERG",
+    "Lou JEANMONNOT",
+    "Julia SIMON",
+    "Oceane MICHELON",
+    "Maren KIRKEEIDE",
+    "Suvi MINKKINEN",
+    "Sonja LEINAMO",
+    "Marthe Krakstad JOHANSEN"
+   ],
    "result": [],
    "ibu": "BT2627SWRLCP01SWSP"
   },
@@ -3569,7 +3587,7 @@
     "10–30 s",
     "Daugiau nei 30 s"
    ],
-   "answer": null,
+   "answer": "10–30 s",
    "points": 1
   },
   {
