@@ -2841,7 +2841,8 @@
     "Marthe Krakstad JOHANSEN",
     "Ella HALVARSSON"
    ],
-   "ibu": "BT2627SWRLCP01SWSP"
+   "ibu": "BT2627SWRLCP01SWSP",
+   "ltuPlace": 91
   },
   {
    "id": "2627-HOC-SP-W",
@@ -3618,7 +3619,7 @@
     "11–15",
     "16 ir daugiau"
    ],
-   "answer": null,
+   "answer": "11–15",
    "points": 1
   },
   {
@@ -3629,7 +3630,7 @@
     "Taip",
     "Ne"
    ],
-   "answer": null,
+   "answer": "Ne",
    "points": 1
   },
   {
