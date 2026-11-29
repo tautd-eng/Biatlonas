@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "updated": "2026-11-28T18:23:33Z",
+ "updated": "2026-11-29T16:10:59Z",
  "races": [
   {
    "id": "2627-KON-IN-M",
@@ -1978,7 +1978,8 @@
     {
      "name": "Jeremy FINELLO",
      "nat": "SUI",
-     "bib": 49
+     "bib": 49,
+     "status": "DNS"
     },
     {
      "name": "Sturla Holm LAEGREID",
@@ -2108,7 +2109,8 @@
     {
      "name": "Vincent BONACCI",
      "nat": "USA",
-     "bib": 75
+     "bib": 75,
+     "status": "DNS"
     },
     {
      "name": "Lukas HASLINGER",
@@ -2158,7 +2160,8 @@
     {
      "name": "Grzegorz GALICA",
      "nat": "POL",
-     "bib": 85
+     "bib": 85,
+     "status": "DNS"
     },
     {
      "name": "Nikita CIGAK",
@@ -2291,8 +2294,16 @@
     "Quentin FILLON MAILLET",
     "Tommaso GIACOMEL"
    ],
-   "result": [],
-   "ibu": "BT2627SWRLCP01SMSP"
+   "result": [
+    "Eric PERROT",
+    "Campbell WRIGHT",
+    "Sebastian SAMUELSSON",
+    "Philipp NAWRATH",
+    "Justus STRELOW",
+    "Johan-Olav Smoerdal BOTN"
+   ],
+   "ibu": "BT2627SWRLCP01SMSP",
+   "ltuPlace": 50
   },
   {
    "id": "2627-KON-SP-W",
