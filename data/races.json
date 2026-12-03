@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "updated": "2026-11-29T17:02:23Z",
+ "updated": "2026-12-03T19:14:12Z",
  "races": [
   {
    "id": "2627-KON-IN-M",
@@ -2851,7 +2851,518 @@
    "name": "Moterų 7,5 km sprintas",
    "start": "2026-12-04T10:25:00Z",
    "team": false,
-   "startlist": [],
+   "startlist": [
+    {
+     "name": "Venla LEHTONEN",
+     "nat": "FIN",
+     "bib": 1
+    },
+    {
+     "name": "Elza BLEIDELE",
+     "nat": "LAT",
+     "bib": 2
+    },
+    {
+     "name": "Valentina DIMITROVA",
+     "nat": "BUL",
+     "bib": 3
+    },
+    {
+     "name": "Chloe LEVINS",
+     "nat": "USA",
+     "bib": 4
+    },
+    {
+     "name": "Polona KLEMENCIC",
+     "nat": "SLO",
+     "bib": 5
+    },
+    {
+     "name": "Anne DE BESCHE",
+     "nat": "DEN",
+     "bib": 6
+    },
+    {
+     "name": "Lena HAECKI-GROSS",
+     "nat": "SUI",
+     "bib": 7
+    },
+    {
+     "name": "Ema KAPUSTOVA",
+     "nat": "SVK",
+     "bib": 8
+    },
+    {
+     "name": "Regina ERMITS",
+     "nat": "EST",
+     "bib": 9
+    },
+    {
+     "name": "Khrystyna DMYTRENKO",
+     "nat": "UKR",
+     "bib": 10
+    },
+    {
+     "name": "Maren KIRKEEIDE",
+     "nat": "NOR",
+     "bib": 11
+    },
+    {
+     "name": "Lotte LIE",
+     "nat": "BEL",
+     "bib": 12
+    },
+    {
+     "name": "Nadia MOSER",
+     "nat": "CAN",
+     "bib": 13
+    },
+    {
+     "name": "Alina STREMOUS",
+     "nat": "MDA",
+     "bib": 14
+    },
+    {
+     "name": "Paula BOTET",
+     "nat": "FRA",
+     "bib": 15
+    },
+    {
+     "name": "Tereza VOBORNIKOVA",
+     "nat": "CZE",
+     "bib": 16
+    },
+    {
+     "name": "Anna JUPPE",
+     "nat": "AUT",
+     "bib": 17
+    },
+    {
+     "name": "Deedra IRWIN",
+     "nat": "USA",
+     "bib": 18
+    },
+    {
+     "name": "Natalia SIDOROWICZ",
+     "nat": "POL",
+     "bib": 19
+    },
+    {
+     "name": "Ingrid Landmark TANDREVOLD",
+     "nat": "NOR",
+     "bib": 20
+    },
+    {
+     "name": "Johanna SKOTTHEIM",
+     "nat": "SWE",
+     "bib": 21
+    },
+    {
+     "name": "Vanessa VOIGT",
+     "nat": "GER",
+     "bib": 22
+    },
+    {
+     "name": "Marlene FICHTNER",
+     "nat": "GER",
+     "bib": 23
+    },
+    {
+     "name": "Aita GASPARIN",
+     "nat": "SUI",
+     "bib": 24
+    },
+    {
+     "name": "Katerina PAVLU",
+     "nat": "CZE",
+     "bib": 25
+    },
+    {
+     "name": "Gilonne GUIGONNAT",
+     "nat": "FRA",
+     "bib": 26
+    },
+    {
+     "name": "Martina TRABUCCHI",
+     "nat": "ITA",
+     "bib": 27
+    },
+    {
+     "name": "Lucie CHARVATOVA",
+     "nat": "CZE",
+     "bib": 28
+    },
+    {
+     "name": "Johanna NORDQVIST",
+     "nat": "SWE",
+     "bib": 29
+    },
+    {
+     "name": "Lora HRISTOVA",
+     "nat": "BUL",
+     "bib": 30
+    },
+    {
+     "name": "Pascale PARADIS",
+     "nat": "CAN",
+     "bib": 31
+    },
+    {
+     "name": "Janina HETTICH-WALZ",
+     "nat": "GER",
+     "bib": 32
+    },
+    {
+     "name": "Julia KINK",
+     "nat": "GER",
+     "bib": 33
+    },
+    {
+     "name": "Monika HOJNISZ-STAREGA",
+     "nat": "POL",
+     "bib": 34
+    },
+    {
+     "name": "Jessica JISLOVA",
+     "nat": "CZE",
+     "bib": 35
+    },
+    {
+     "name": "Anna-Karin HEIJDENBERG",
+     "nat": "SWE",
+     "bib": 36
+    },
+    {
+     "name": "Hannah AUCHENTALLER",
+     "nat": "ITA",
+     "bib": 37
+    },
+    {
+     "name": "Suvi MINKKINEN",
+     "nat": "FIN",
+     "bib": 38
+    },
+    {
+     "name": "Susan KUELM",
+     "nat": "EST",
+     "bib": 39
+    },
+    {
+     "name": "Joanna JAKIELA",
+     "nat": "POL",
+     "bib": 40
+    },
+    {
+     "name": "Anastasiya KUZMINA",
+     "nat": "SVK",
+     "bib": 41
+    },
+    {
+     "name": "Camille BENED",
+     "nat": "FRA",
+     "bib": 42
+    },
+    {
+     "name": "Anna ANDEXER",
+     "nat": "AUT",
+     "bib": 43
+    },
+    {
+     "name": "Tuuli TOMINGAS",
+     "nat": "EST",
+     "bib": 44
+    },
+    {
+     "name": "Anika KOZICA",
+     "nat": "CRO",
+     "bib": 45
+    },
+    {
+     "name": "Anna MAGNUSSON",
+     "nat": "SWE",
+     "bib": 46
+    },
+    {
+     "name": "Michela CARRARA",
+     "nat": "ITA",
+     "bib": 47
+    },
+    {
+     "name": "Karoline Offigstad KNOTTEN",
+     "nat": "NOR",
+     "bib": 48
+    },
+    {
+     "name": "Anna GANDLER",
+     "nat": "AUT",
+     "bib": 49
+    },
+    {
+     "name": "Lou JEANMONNOT",
+     "nat": "FRA",
+     "bib": 50
+    },
+    {
+     "name": "Anna MAKA",
+     "nat": "POL",
+     "bib": 51
+    },
+    {
+     "name": "Justine BRAISAZ-BOUCHET",
+     "nat": "FRA",
+     "bib": 52
+    },
+    {
+     "name": "Lena REPINC",
+     "nat": "SLO",
+     "bib": 53
+    },
+    {
+     "name": "Julia SIMON",
+     "nat": "FRA",
+     "bib": 54
+    },
+    {
+     "name": "Milena TODOROVA",
+     "nat": "BUL",
+     "bib": 55
+    },
+    {
+     "name": "Sonja LEINAMO",
+     "nat": "FIN",
+     "bib": 56
+    },
+    {
+     "name": "Lea MEIER",
+     "nat": "SUI",
+     "bib": 57
+    },
+    {
+     "name": "Kamila ZUK",
+     "nat": "POL",
+     "bib": 58
+    },
+    {
+     "name": "Oleksandra MERKUSHYNA",
+     "nat": "UKR",
+     "bib": 59
+    },
+    {
+     "name": "Julia TANNHEIMER",
+     "nat": "GER",
+     "bib": 60
+    },
+    {
+     "name": "Inka HAMALAINEN",
+     "nat": "FIN",
+     "bib": 61
+    },
+    {
+     "name": "Ella HALVARSSON",
+     "nat": "SWE",
+     "bib": 62
+    },
+    {
+     "name": "Amy BASERGA",
+     "nat": "SUI",
+     "bib": 63
+    },
+    {
+     "name": "Oceane MICHELON",
+     "nat": "FRA",
+     "bib": 64
+    },
+    {
+     "name": "Baiba BENDIKA",
+     "nat": "LAT",
+     "bib": 65
+    },
+    {
+     "name": "Elvira OEBERG",
+     "nat": "SWE",
+     "bib": 66
+    },
+    {
+     "name": "Maria REMENOVA",
+     "nat": "SVK",
+     "bib": 67
+    },
+    {
+     "name": "Fabiana CARPELLA",
+     "nat": "ITA",
+     "bib": 68
+    },
+    {
+     "name": "Lucinda ANDERSON",
+     "nat": "USA",
+     "bib": 69
+    },
+    {
+     "name": "Marthe Krakstad JOHANSEN",
+     "nat": "NOR",
+     "bib": 70
+    },
+    {
+     "name": "Anna WEIDEL",
+     "nat": "GER",
+     "bib": 71
+    },
+    {
+     "name": "Lisa VITTOZZI",
+     "nat": "ITA",
+     "bib": 72
+    },
+    {
+     "name": "Anastasiya MERKUSHYNA",
+     "nat": "UKR",
+     "bib": 73
+    },
+    {
+     "name": "Juni ARNEKLEIV",
+     "nat": "NOR",
+     "bib": 74
+    },
+    {
+     "name": "Maria ZDRAVKOVA",
+     "nat": "BUL",
+     "bib": 75
+    },
+    {
+     "name": "Zuzana REMENOVA",
+     "nat": "SVK",
+     "bib": 76
+    },
+    {
+     "name": "Samuela COMOLA",
+     "nat": "ITA",
+     "bib": 77
+    },
+    {
+     "name": "Erika JANKA",
+     "nat": "FIN",
+     "bib": 78
+    },
+    {
+     "name": "Lydia METTLER",
+     "nat": "SUI",
+     "bib": 79
+    },
+    {
+     "name": "Margie FREED",
+     "nat": "USA",
+     "bib": 80
+    },
+    {
+     "name": "Dunja ZDOUC",
+     "nat": "AUT",
+     "bib": 81
+    },
+    {
+     "name": "Lara WAGNER",
+     "nat": "AUT",
+     "bib": 82
+    },
+    {
+     "name": "Ekaterina AVVAKUMOVA",
+     "nat": "KOR",
+     "bib": 83
+    },
+    {
+     "name": "Marisa EMONTS",
+     "nat": "BEL",
+     "bib": 84
+    },
+    {
+     "name": "Natalja KOCERGINA",
+     "nat": "LTU",
+     "bib": 85
+    },
+    {
+     "name": "Ukaleq Astri SLETTEMARK",
+     "nat": "GRL",
+     "bib": 86
+    },
+    {
+     "name": "Gillian GOWLING",
+     "nat": "CAN",
+     "bib": 87
+    },
+    {
+     "name": "Ela SEVER",
+     "nat": "SLO",
+     "bib": 88
+    },
+    {
+     "name": "Konstantina CHARALAMPIDOU",
+     "nat": "GRE",
+     "bib": 89
+    },
+    {
+     "name": "Darya DOLIDOVICH",
+     "nat": "BRT",
+     "bib": 90
+    },
+    {
+     "name": "Sandra BULINA",
+     "nat": "LAT",
+     "bib": 91
+    },
+    {
+     "name": "Laura KINYBAYEVA",
+     "nat": "KAZ",
+     "bib": 92
+    },
+    {
+     "name": "Manca CASERMAN",
+     "nat": "SLO",
+     "bib": 93
+    },
+    {
+     "name": "Olena HORODNA",
+     "nat": "UKR",
+     "bib": 94
+    },
+    {
+     "name": "Jumi JUNG",
+     "nat": "KOR",
+     "bib": 95
+    },
+    {
+     "name": "Chloe DUPONT",
+     "nat": "GBR",
+     "bib": 96
+    },
+    {
+     "name": "Hanna-Brita KAASIK",
+     "nat": "EST",
+     "bib": 97
+    },
+    {
+     "name": "Aisha RAKISHEVA",
+     "nat": "KAZ",
+     "bib": 98
+    },
+    {
+     "name": "Lucie JANDUROVA",
+     "nat": "CZE",
+     "bib": 99
+    },
+    {
+     "name": "Shawna PENDRY",
+     "nat": "GBR",
+     "bib": 100
+    },
+    {
+     "name": "Milana GENEVA",
+     "nat": "KAZ",
+     "bib": 101
+    },
+    {
+     "name": "Eve BOUVARD",
+     "nat": "BEL",
+     "bib": 102
+    }
+   ],
    "favorites": [],
    "result": [],
    "ibu": "BT2627SWRLCP02SWSP"
@@ -2862,7 +3373,558 @@
    "name": "Vyrų 10 km sprintas",
    "start": "2026-12-04T13:15:00Z",
    "team": false,
-   "startlist": [],
+   "startlist": [
+    {
+     "name": "Lukas HASLINGER",
+     "nat": "AUT",
+     "bib": 1
+    },
+    {
+     "name": "Vytautas STROLIA",
+     "nat": "LTU",
+     "bib": 2
+    },
+    {
+     "name": "Matthias RIEBLI",
+     "nat": "SUI",
+     "bib": 3
+    },
+    {
+     "name": "Christoph PIRCHER",
+     "nat": "ITA",
+     "bib": 4
+    },
+    {
+     "name": "Dmitrii SHAMAEV",
+     "nat": "ROU",
+     "bib": 5
+    },
+    {
+     "name": "Philip LINDKVIST-FLOETTEN",
+     "nat": "SWE",
+     "bib": 6
+    },
+    {
+     "name": "Miha DOVZAN",
+     "nat": "SLO",
+     "bib": 7
+    },
+    {
+     "name": "Guillaume POIROT",
+     "nat": "FRA",
+     "bib": 8
+    },
+    {
+     "name": "Simon KAISER",
+     "nat": "GER",
+     "bib": 9
+    },
+    {
+     "name": "Jacques JEFFERIES",
+     "nat": "GBR",
+     "bib": 10
+    },
+    {
+     "name": "Otto INVENIUS",
+     "nat": "FIN",
+     "bib": 11
+    },
+    {
+     "name": "Jakub BORGULA",
+     "nat": "SVK",
+     "bib": 12
+    },
+    {
+     "name": "Pavel MAGAZEEV",
+     "nat": "MDA",
+     "bib": 13
+    },
+    {
+     "name": "Mikulas KARLIK",
+     "nat": "CZE",
+     "bib": 14
+    },
+    {
+     "name": "Asset DYUSSENOV",
+     "nat": "KAZ",
+     "bib": 15
+    },
+    {
+     "name": "Fabian KASKEL",
+     "nat": "GER",
+     "bib": 16
+    },
+    {
+     "name": "Marcin ZAWOL",
+     "nat": "POL",
+     "bib": 17
+    },
+    {
+     "name": "Dominic UNTERWEGER",
+     "nat": "AUT",
+     "bib": 18
+    },
+    {
+     "name": "Dmytro PIDRUCHNYI",
+     "nat": "UKR",
+     "bib": 19
+    },
+    {
+     "name": "Jakov FAK",
+     "nat": "SLO",
+     "bib": 20
+    },
+    {
+     "name": "Rihards LOZBERS",
+     "nat": "LAT",
+     "bib": 21
+    },
+    {
+     "name": "Lukas HOFER",
+     "nat": "ITA",
+     "bib": 22
+    },
+    {
+     "name": "Vaclav CERVENKA",
+     "nat": "USA",
+     "bib": 23
+    },
+    {
+     "name": "Vitezslav HORNIG",
+     "nat": "CZE",
+     "bib": 24
+    },
+    {
+     "name": "Einar HEDEGART",
+     "nat": "NOR",
+     "bib": 25
+    },
+    {
+     "name": "Mark-Markos KEHVA",
+     "nat": "EST",
+     "bib": 26
+    },
+    {
+     "name": "Michal KRCMAR",
+     "nat": "CZE",
+     "bib": 27
+    },
+    {
+     "name": "Andrejs RASTORGUJEVS",
+     "nat": "LAT",
+     "bib": 28
+    },
+    {
+     "name": "Olli HIIDENSALO",
+     "nat": "FIN",
+     "bib": 29
+    },
+    {
+     "name": "Quentin FILLON MAILLET",
+     "nat": "FRA",
+     "bib": 30
+    },
+    {
+     "name": "Martin MATKO",
+     "nat": "SVK",
+     "bib": 31
+    },
+    {
+     "name": "Joscha BURKHALTER",
+     "nat": "SUI",
+     "bib": 32
+    },
+    {
+     "name": "Elias SEIDL",
+     "nat": "GER",
+     "bib": 33
+    },
+    {
+     "name": "Thierry LANGER",
+     "nat": "BEL",
+     "bib": 34
+    },
+    {
+     "name": "Florent CLAUDE",
+     "nat": "BEL",
+     "bib": 35
+    },
+    {
+     "name": "Blagoy TODEV",
+     "nat": "BUL",
+     "bib": 36
+    },
+    {
+     "name": "Sebastian STALDER",
+     "nat": "SUI",
+     "bib": 37
+    },
+    {
+     "name": "Tommaso GIACOMEL",
+     "nat": "ITA",
+     "bib": 38
+    },
+    {
+     "name": "Tomas MIKYSKA",
+     "nat": "CZE",
+     "bib": 39
+    },
+    {
+     "name": "Tuomas HARJULA",
+     "nat": "FIN",
+     "bib": 40
+    },
+    {
+     "name": "Bohdan BORKOVSKYI",
+     "nat": "UKR",
+     "bib": 41
+    },
+    {
+     "name": "Kristo SIIMER",
+     "nat": "EST",
+     "bib": 42
+    },
+    {
+     "name": "George COLTEA",
+     "nat": "ROU",
+     "bib": 43
+    },
+    {
+     "name": "Philipp HORN",
+     "nat": "GER",
+     "bib": 44
+    },
+    {
+     "name": "Arttu HEIKKINEN",
+     "nat": "FIN",
+     "bib": 45
+    },
+    {
+     "name": "Campbell WRIGHT",
+     "nat": "USA",
+     "bib": 46
+    },
+    {
+     "name": "Jan GUNKA",
+     "nat": "POL",
+     "bib": 47
+    },
+    {
+     "name": "Vitalii MANDZYN",
+     "nat": "UKR",
+     "bib": 48
+    },
+    {
+     "name": "Renars BIRKENTALS",
+     "nat": "LAT",
+     "bib": 49
+    },
+    {
+     "name": "Isak Leknes FREY",
+     "nat": "NOR",
+     "bib": 50
+    },
+    {
+     "name": "Viktor BRANDT",
+     "nat": "SWE",
+     "bib": 51
+    },
+    {
+     "name": "Eric PERROT",
+     "nat": "FRA",
+     "bib": 52
+    },
+    {
+     "name": "Vladislav KIREYEV",
+     "nat": "KAZ",
+     "bib": 53
+    },
+    {
+     "name": "Johan-Olav Smoerdal BOTN",
+     "nat": "NOR",
+     "bib": 54
+    },
+    {
+     "name": "Grzegorz GALICA",
+     "nat": "POL",
+     "bib": 55
+    },
+    {
+     "name": "Sebastian SAMUELSSON",
+     "nat": "SWE",
+     "bib": 56
+    },
+    {
+     "name": "Maxime GERMAIN",
+     "nat": "USA",
+     "bib": 57
+    },
+    {
+     "name": "Sturla Holm LAEGREID",
+     "nat": "NOR",
+     "bib": 58
+    },
+    {
+     "name": "Lovro PLANKO",
+     "nat": "SLO",
+     "bib": 59
+    },
+    {
+     "name": "Justus STRELOW",
+     "nat": "GER",
+     "bib": 60
+    },
+    {
+     "name": "Nicola ROMANIN",
+     "nat": "ITA",
+     "bib": 61
+    },
+    {
+     "name": "Martin ULDAL",
+     "nat": "NOR",
+     "bib": 62
+    },
+    {
+     "name": "Fabien CLAUDE",
+     "nat": "FRA",
+     "bib": 63
+    },
+    {
+     "name": "Niklas HARTWEG",
+     "nat": "SUI",
+     "bib": 64
+    },
+    {
+     "name": "Rene ZAHKNA",
+     "nat": "EST",
+     "bib": 65
+    },
+    {
+     "name": "Emilien CLAUDE",
+     "nat": "FRA",
+     "bib": 66
+    },
+    {
+     "name": "Jesper NELIN",
+     "nat": "SWE",
+     "bib": 67
+    },
+    {
+     "name": "Martin PONSILUOMA",
+     "nat": "SWE",
+     "bib": 68
+    },
+    {
+     "name": "Vladimir ILIEV",
+     "nat": "BUL",
+     "bib": 69
+    },
+    {
+     "name": "Gaetan PATUREL",
+     "nat": "FRA",
+     "bib": 70
+    },
+    {
+     "name": "Elia ZENI",
+     "nat": "ITA",
+     "bib": 71
+    },
+    {
+     "name": "Vetle Sjaastad CHRISTIANSEN",
+     "nat": "NOR",
+     "bib": 72
+    },
+    {
+     "name": "Kresimir CRNKOVIC",
+     "nat": "CRO",
+     "bib": 73
+    },
+    {
+     "name": "Oscar LOMBARDOT",
+     "nat": "FRA",
+     "bib": 74
+    },
+    {
+     "name": "Fabian MUELLAUER",
+     "nat": "AUT",
+     "bib": 75
+    },
+    {
+     "name": "Philipp NAWRATH",
+     "nat": "GER",
+     "bib": 76
+    },
+    {
+     "name": "Melker NORDGREN",
+     "nat": "SWE",
+     "bib": 77
+    },
+    {
+     "name": "Konrad BADACZ",
+     "nat": "POL",
+     "bib": 78
+    },
+    {
+     "name": "Fredrik MUEHLBACHER",
+     "nat": "AUT",
+     "bib": 79
+    },
+    {
+     "name": "Simon ADAMOV",
+     "nat": "SVK",
+     "bib": 80
+    },
+    {
+     "name": "Jimi KLEMETTINEN",
+     "nat": "FIN",
+     "bib": 81
+    },
+    {
+     "name": "Vincent BONACCI",
+     "nat": "USA",
+     "bib": 82
+    },
+    {
+     "name": "Didier BIONAZ",
+     "nat": "ITA",
+     "bib": 83
+    },
+    {
+     "name": "Aleksandrs PATRIJUKS",
+     "nat": "LAT",
+     "bib": 84
+    },
+    {
+     "name": "Jonas MARECEK",
+     "nat": "CZE",
+     "bib": 85
+    },
+    {
+     "name": "Denys NASYKO",
+     "nat": "UKR",
+     "bib": 86
+    },
+    {
+     "name": "Cornel PUCHIANU",
+     "nat": "ROU",
+     "bib": 87
+    },
+    {
+     "name": "Karl Rasmus TIISLAR",
+     "nat": "EST",
+     "bib": 88
+    },
+    {
+     "name": "Maksim FOMIN",
+     "nat": "LTU",
+     "bib": 89
+    },
+    {
+     "name": "Alexandr MUKHIN",
+     "nat": "KAZ",
+     "bib": 90
+    },
+    {
+     "name": "Timofei LAPSHIN",
+     "nat": "KOR",
+     "bib": 91
+    },
+    {
+     "name": "James PACAL",
+     "nat": "SUI",
+     "bib": 92
+    },
+    {
+     "name": "Matthew STRUM",
+     "nat": "CAN",
+     "bib": 93
+    },
+    {
+     "name": "Nikita CIGAK",
+     "nat": "LTU",
+     "bib": 94
+    },
+    {
+     "name": "Georgi DZHORGOV",
+     "nat": "BUL",
+     "bib": 95
+    },
+    {
+     "name": "Aljaz OMEJC",
+     "nat": "SLO",
+     "bib": 96
+    },
+    {
+     "name": "Dujin CHOI",
+     "nat": "KOR",
+     "bib": 97
+    },
+    {
+     "name": "Jasper FLEMING",
+     "nat": "CAN",
+     "bib": 98
+    },
+    {
+     "name": "Kiyomasa OJIMA",
+     "nat": "JPN",
+     "bib": 99
+    },
+    {
+     "name": "Vasil ZASHEV",
+     "nat": "BUL",
+     "bib": 100
+    },
+    {
+     "name": "Ruj GROSELJ SIMIC",
+     "nat": "SLO",
+     "bib": 101
+    },
+    {
+     "name": "Maksim MAKAROV",
+     "nat": "MDA",
+     "bib": 102
+    },
+    {
+     "name": "Graham BENSON",
+     "nat": "GBR",
+     "bib": 103
+    },
+    {
+     "name": "Emil FRISK",
+     "nat": "DEN",
+     "bib": 104
+    },
+    {
+     "name": "Horia URS",
+     "nat": "ROU",
+     "bib": 105
+    },
+    {
+     "name": "Gavin JOHNSTON",
+     "nat": "CAN",
+     "bib": 106
+    },
+    {
+     "name": "Masaharu YAMAMOTO",
+     "nat": "JPN",
+     "bib": 107
+    },
+    {
+     "name": "Will KOCH",
+     "nat": "USA",
+     "bib": 108
+    },
+    {
+     "name": "Sondre SLETTEMARK",
+     "nat": "GRL",
+     "bib": 109
+    },
+    {
+     "name": "Sam PARMANTIER",
+     "nat": "BEL",
+     "bib": 110
+    }
+   ],
    "favorites": [],
    "result": [],
    "ibu": "BT2627SWRLCP02SMSP"
