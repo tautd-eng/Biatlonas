@@ -4785,6 +4785,19 @@
    ],
    "answer": null,
    "points": 1
+  },
+  {
+   "id": "q-2627-CP03-SWSP",
+   "raceId": "2627-CP03-SWSP",
+   "q": "Kurioje vietoje finišuos geriausia lietuvė?",
+   "options": [
+    "1–40",
+    "41–60",
+    "61–80",
+    "81 ar žemiau / nefinišuos"
+   ],
+   "answer": null,
+   "points": 1
   }
  ]
 }
