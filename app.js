@@ -221,7 +221,7 @@ function tickCountdowns() {
 
 function myState(r) {
   const pk = pickOf(r, S.myName);
-  if (hasResult(r)) return { cls: "st-done", label: pk && !pk.late ? `Rezultatai · ${fmtPts(raceTotal(r, S.myName))} t.` : `Rezultatai · nespėta (${fmtPts(missPoints(r))} t.)` };
+  if (hasResult(r)) return { cls: "st-done", label: pk && !pk.late ? `Rezultatai · ${fmtPts(raceTotal(r, S.myName))} t.` : `Rezultatai · nespėta (${fmtPts(raceTotal(r, S.myName))} t.)` };
   if (isLocked(r)) return pk && !pk.late ? { cls: "st-picked", label: "🔒 Spėta" } : { cls: "st-locked", label: "🔒 Nespėta" };
   if (pk) return { cls: "st-picked", label: "✓ Spėta" };
   if (!(r.startlist || []).length) return { cls: "st-wait", label: "⏳ Laukiam sąrašo" };
@@ -263,7 +263,7 @@ function banner(r) {
   else if (m.cls === "st-wait") text = "⏳ Startų sąrašas dar nepaskelbtas – spėti dar negalima";
   else if (m.cls === "st-locked") text = "🔒 Rungtis prasidėjo – tu nespėjai";
   else if (m.cls === "st-picked") text = isLocked(r) ? "🔒 Tavo spėjimas užfiksuotas" : `✓ Tavo spėjimas pateiktas${when ? " (" + when + ")" : ""} – iki starto dar gali keisti`;
-  else text = pk && !pk.late ? `🏁 Rezultatai: surinkai ${fmtPts(raceTotal(r, S.myName))} t.` : `🏁 Rezultatai paskelbti – tu nespėjai (${fmtPts(missPoints(r))} t.)`;
+  else text = pk && !pk.late ? `🏁 Rezultatai: surinkai ${fmtPts(raceTotal(r, S.myName))} t.` : `🏁 Rezultatai paskelbti – tu nespėjai (${fmtPts(raceTotal(r, S.myName))} t.)`;
   const left = !isLocked(r) ? `<div class="banner-cd">⏰ Spėjimą pateikti liko: ${cd(r.start)}</div>` : "";
   return `<div class="banner ${m.cls}">${esc(text)}${left}</div>`;
 }
@@ -283,7 +283,8 @@ function missPoints(r) {
   const t = players().filter(p => validPick(r, p)).map(p => baseTotal(r, p));
   return t.length ? Math.max(0, Math.min(...t) - 1) : 0;  // niekada ne minusas
 }
-const raceTotal = (r, p) => validPick(r, p) ? baseTotal(r, p) : missPoints(r);
+// papildomo klausimo taškas praleidusiam rungtį vis tiek prisideda
+const raceTotal = (r, p) => validPick(r, p) ? baseTotal(r, p) : missPoints(r) + bonusPoints(questionFor(r), p);
 function bonusOf(q, name) { const uid = S.claims[name]; return uid ? S.bonus[q.id + "__" + uid] : undefined; }
 function bonusPoints(q, name) {
   if (!q || q.answer == null) return 0;
@@ -642,7 +643,7 @@ function renderRules() {
     </table>
     <ul>
       <li>Jei spėtas sportininkas baigė 7-as ar žemiau – 0 taškų.</li>
-      <li>Nespėjęs rungties (arba pakeitęs spėjimą po starto) gauna <b>1 tašku mažiau</b> nei mažiausiai toje rungtyje surinkęs spėjęs dalyvis (įskaitant papildomą klausimą), bet ne mažiau nei 0. Jei mažiausiai surinkęs gavo 0 – praleidęs irgi gauna 0.</li>
+      <li>Nespėjęs rungties (arba pakeitęs spėjimą po starto) gauna <b>1 tašku mažiau</b> nei mažiausiai toje rungtyje surinkęs spėjęs dalyvis (įskaitant papildomą klausimą), bet ne mažiau nei 0. Jei mažiausiai surinkęs gavo 0 – praleidęs irgi gauna 0. Jei praleidęs vis tiek atsakė į papildomą klausimą – to klausimo taškas prisideda.</li>
       <li>Pasaulio čempionato rungtims taškai dauginami iš <b>${fmtPts(M)}</b>.</li>
       <li>Lentelėje lygių taškų atveju aukščiau tas, kas <b>laimėjo daugiau etapų</b> (daugiausiai taškų etape), po to – daugiau tikslių pataikymų.</li>
     </ul>
