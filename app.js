@@ -221,7 +221,7 @@ function tickCountdowns() {
 
 function myState(r) {
   const pk = pickOf(r, S.myName);
-  if (hasResult(r)) return { cls: "st-done", label: pk && !pk.late ? `Rezultatai · ${fmtPts(score(r, pk).pts)} t.` : "Rezultatai · nespėta" };
+  if (hasResult(r)) return { cls: "st-done", label: pk && !pk.late ? `Rezultatai · ${fmtPts(raceTotal(r, S.myName))} t.` : `Rezultatai · nespėta (${fmtPts(missPoints(r))} t.)` };
   if (isLocked(r)) return pk && !pk.late ? { cls: "st-picked", label: "🔒 Spėta" } : { cls: "st-locked", label: "🔒 Nespėta" };
   if (pk) return { cls: "st-picked", label: "✓ Spėta" };
   if (!(r.startlist || []).length) return { cls: "st-wait", label: "⏳ Laukiam sąrašo" };
@@ -263,7 +263,7 @@ function banner(r) {
   else if (m.cls === "st-wait") text = "⏳ Startų sąrašas dar nepaskelbtas – spėti dar negalima";
   else if (m.cls === "st-locked") text = "🔒 Rungtis prasidėjo – tu nespėjai";
   else if (m.cls === "st-picked") text = isLocked(r) ? "🔒 Tavo spėjimas užfiksuotas" : `✓ Tavo spėjimas pateiktas${when ? " (" + when + ")" : ""} – iki starto dar gali keisti`;
-  else text = pk && !pk.late ? `🏁 Rezultatai: surinkai ${fmtPts(score(r, pk).pts)} t.` : "🏁 Rezultatai paskelbti – tu nespėjai";
+  else text = pk && !pk.late ? `🏁 Rezultatai: surinkai ${fmtPts(raceTotal(r, S.myName))} t.` : `🏁 Rezultatai paskelbti – tu nespėjai (${fmtPts(missPoints(r))} t.)`;
   const left = !isLocked(r) ? `<div class="banner-cd">⏰ Spėjimą pateikti liko: ${cd(r.start)}</div>` : "";
   return `<div class="banner ${m.cls}">${esc(text)}${left}</div>`;
 }
@@ -275,7 +275,15 @@ function qCloses(q) {
 }
 function questionFor(r) { return (S.questions || []).find(q => q.raceId === r.id); }
 // rungties taškai su papildomu klausimu
-const raceTotal = (r, p) => score(r, pickOf(r, p)).pts + bonusPoints(questionFor(r), p);
+const validPick = (r, p) => { const pk = pickOf(r, p); return !!(pk && !pk.late); };
+const baseTotal = (r, p) => score(r, pickOf(r, p)).pts + bonusPoints(questionFor(r), p);
+// nespėjęs (arba spėjęs po starto) gauna 1 t. mažiau nei mažiausiai surinkęs spėjęs dalyvis
+function missPoints(r) {
+  if (!hasResult(r)) return 0;
+  const t = players().filter(p => validPick(r, p)).map(p => baseTotal(r, p));
+  return t.length ? Math.min(...t) - 1 : 0;
+}
+const raceTotal = (r, p) => validPick(r, p) ? baseTotal(r, p) : missPoints(r);
 function bonusOf(q, name) { const uid = S.claims[name]; return uid ? S.bonus[q.id + "__" + uid] : undefined; }
 function bonusPoints(q, name) {
   if (!q || q.answer == null) return 0;
@@ -327,7 +335,7 @@ function stageView(st, raceId) {
     : locked ? `<span class="badge b-live">Užrakinta</span>` : `<span class="badge b-open">Atvira</span>`;
   const chips = players().map(p => {
     const pk = pickOf(r, p);
-    if (done && pk) return `<span class="chip ok">${esc(p)}: ${fmtPts(raceTotal(r, p))} t.</span>`;
+    if (done) return `<span class="chip ${validPick(r, p) ? "ok" : ""}">${esc(p)}: ${fmtPts(raceTotal(r, p))} t.${validPick(r, p) ? "" : " (nespėta)"}</span>`;
     return `<span class="chip ${pk && !pk.late ? "ok" : ""}">${esc(p)} ${pk && !pk.late ? "✓" : "–"}</span>`;
   }).join("");
   return `<a class="back" href="#">← Visi etapai</a>
@@ -518,7 +526,7 @@ function raceBody(r, locked, done) {
         return `<td class="${ok ? "hit-exact" : ""}">${t ? tierLabel(t) : "?"}${done ? ` (${fmtPts(s.ltu)})` : ` · ${t ? t.pts : "?"} t.`}</td>`;
       }).join("") + (done ? `<td><b>${typeof r.ltuPlace === "number" ? r.ltuPlace + " vt." : "–"}</b></td>` : "") + `</tr>`;
     }
-    if (done) h += `<tr><td></td>${sc.map(x => `<td class="pts">${fmtPts(x.s.pts)} t.</td>`).join("")}<td></td></tr>`;
+    if (done) h += `<tr><td></td>${sc.map((x, i) => `<td class="pts">${x.pk && !x.pk.late ? fmtPts(x.s.pts) + " t." : `nespėta: ${fmtPts(missPoints(r))} t.`}</td>`).join("")}<td></td></tr>`;
     h += `</table>`;
     if (done) {
       const bon = sc.map((x, i) => x.s.bonus.length ? `${esc(players()[i])}: ${x.s.bonus.join(", ")}` : "").filter(Boolean);
@@ -563,12 +571,12 @@ function renderTable() {
     const best = Math.max(...ps.map(p => raceTotal(r, p)));
     sc.forEach((s, i) => {
       const pk = pickOf(r, ps[i]); if (pk && !pk.late) tot[i].races++;
-      tot[i].pts += s.pts;
+      tot[i].pts += raceTotal(r, ps[i]);
       tot[i].exact += s.marks.filter(m => m === "exact").length;
       tot[i].adj += s.marks.filter(m => m === "adj").length;
       tot[i].top += s.marks.filter(m => m === "top").length;
       if (s.ltu > 0) tot[i].ltuHits = (tot[i].ltuHits || 0) + 1;
-      const b = bonusPoints(questionFor(r), ps[i]); tot[i].pts += b; if (b) tot[i].qHits = (tot[i].qHits || 0) + 1;
+      const b = bonusPoints(questionFor(r), ps[i]); if (b) tot[i].qHits = (tot[i].qHits || 0) + 1;
       if (best > 0 && raceTotal(r, ps[i]) === best) tot[i].raceWins++;
     });
   }
@@ -634,6 +642,7 @@ function renderRules() {
     </table>
     <ul>
       <li>Jei spėtas sportininkas baigė 7-as ar žemiau – 0 taškų.</li>
+      <li>Nespėjęs rungties (arba pakeitęs spėjimą po starto) gauna <b>1 tašku mažiau</b> nei mažiausiai toje rungtyje surinkęs spėjęs dalyvis (įskaitant papildomą klausimą). Gali būti ir minusas, pvz. −1.</li>
       <li>Pasaulio čempionato rungtims taškai dauginami iš <b>${fmtPts(M)}</b>.</li>
       <li>Lentelėje lygių taškų atveju aukščiau tas, kas <b>laimėjo daugiau etapų</b> (daugiausiai taškų etape), po to – daugiau tikslių pataikymų.</li>
     </ul>
