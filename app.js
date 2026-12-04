@@ -277,11 +277,11 @@ function questionFor(r) { return (S.questions || []).find(q => q.raceId === r.id
 // rungties taškai su papildomu klausimu
 const validPick = (r, p) => { const pk = pickOf(r, p); return !!(pk && !pk.late); };
 const baseTotal = (r, p) => score(r, pickOf(r, p)).pts + bonusPoints(questionFor(r), p);
-// nespėjęs (arba spėjęs po starto) gauna 1 t. mažiau nei mažiausiai surinkęs spėjęs dalyvis
+// praleidęs rungtį (nespėjęs arba spėjęs po starto) gauna 1 t. mažiau nei mažiausiai surinkęs spėjęs dalyvis, bet ne mažiau nei 0
 function missPoints(r) {
   if (!hasResult(r)) return 0;
   const t = players().filter(p => validPick(r, p)).map(p => baseTotal(r, p));
-  return t.length ? Math.min(...t) - 1 : 0;
+  return t.length ? Math.max(0, Math.min(...t) - 1) : 0;  // niekada ne minusas
 }
 const raceTotal = (r, p) => validPick(r, p) ? baseTotal(r, p) : missPoints(r);
 function bonusOf(q, name) { const uid = S.claims[name]; return uid ? S.bonus[q.id + "__" + uid] : undefined; }
@@ -642,7 +642,7 @@ function renderRules() {
     </table>
     <ul>
       <li>Jei spėtas sportininkas baigė 7-as ar žemiau – 0 taškų.</li>
-      <li>Nespėjęs rungties (arba pakeitęs spėjimą po starto) gauna <b>1 tašku mažiau</b> nei mažiausiai toje rungtyje surinkęs spėjęs dalyvis (įskaitant papildomą klausimą). Gali būti ir minusas, pvz. −1.</li>
+      <li>Nespėjęs rungties (arba pakeitęs spėjimą po starto) gauna <b>1 tašku mažiau</b> nei mažiausiai toje rungtyje surinkęs spėjęs dalyvis (įskaitant papildomą klausimą), bet ne mažiau nei 0. Jei mažiausiai surinkęs gavo 0 – praleidęs irgi gauna 0.</li>
       <li>Pasaulio čempionato rungtims taškai dauginami iš <b>${fmtPts(M)}</b>.</li>
       <li>Lentelėje lygių taškų atveju aukščiau tas, kas <b>laimėjo daugiau etapų</b> (daugiausiai taškų etape), po to – daugiau tikslių pataikymų.</li>
     </ul>
