@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "updated": "2026-12-04T13:35:54Z",
+ "updated": "2026-12-04T19:12:49Z",
  "races": [
   {
    "id": "2627-KON-IN-M",
@@ -3955,8 +3955,16 @@
     "Johan-Olav Smoerdal BOTN",
     "Philipp NAWRATH"
    ],
-   "result": [],
-   "ibu": "BT2627SWRLCP02SMSP"
+   "result": [
+    "Einar HEDEGART",
+    "Philipp NAWRATH",
+    "Eric PERROT",
+    "Martin ULDAL",
+    "Campbell WRIGHT",
+    "Isak Leknes FREY"
+   ],
+   "ibu": "BT2627SWRLCP02SMSP",
+   "ltuPlace": 15
   },
   {
    "id": "2627-HOC-PU-W",
@@ -4336,7 +4344,368 @@
    "name": "Vyrų 12,5 km persekiojimas",
    "start": "2026-12-05T13:30:00Z",
    "team": false,
-   "startlist": [],
+   "startlist": [
+    {
+     "name": "Einar HEDEGART",
+     "nat": "NOR",
+     "bib": 1,
+     "behind": ""
+    },
+    {
+     "name": "Philipp NAWRATH",
+     "nat": "GER",
+     "bib": 2,
+     "behind": "+0:16"
+    },
+    {
+     "name": "Eric PERROT",
+     "nat": "FRA",
+     "bib": 3,
+     "behind": "+0:19"
+    },
+    {
+     "name": "Martin ULDAL",
+     "nat": "NOR",
+     "bib": 4,
+     "behind": "+0:26"
+    },
+    {
+     "name": "Campbell WRIGHT",
+     "nat": "USA",
+     "bib": 5,
+     "behind": "+0:29"
+    },
+    {
+     "name": "Isak Leknes FREY",
+     "nat": "NOR",
+     "bib": 6,
+     "behind": "+0:39"
+    },
+    {
+     "name": "Johan-Olav Smoerdal BOTN",
+     "nat": "NOR",
+     "bib": 7,
+     "behind": "+0:42"
+    },
+    {
+     "name": "Emilien CLAUDE",
+     "nat": "FRA",
+     "bib": 8,
+     "behind": "+0:42"
+    },
+    {
+     "name": "Sturla Holm LAEGREID",
+     "nat": "NOR",
+     "bib": 9,
+     "behind": "+0:46"
+    },
+    {
+     "name": "Viktor BRANDT",
+     "nat": "SWE",
+     "bib": 10,
+     "behind": "+0:51"
+    },
+    {
+     "name": "Nicola ROMANIN",
+     "nat": "ITA",
+     "bib": 11,
+     "behind": "+0:56"
+    },
+    {
+     "name": "Quentin FILLON MAILLET",
+     "nat": "FRA",
+     "bib": 12,
+     "behind": "+0:57"
+    },
+    {
+     "name": "Dmytro PIDRUCHNYI",
+     "nat": "UKR",
+     "bib": 13,
+     "behind": "+1:00"
+    },
+    {
+     "name": "Philipp HORN",
+     "nat": "GER",
+     "bib": 14,
+     "behind": "+1:02"
+    },
+    {
+     "name": "Vytautas STROLIA",
+     "nat": "LTU",
+     "bib": 15,
+     "behind": "+1:03"
+    },
+    {
+     "name": "Justus STRELOW",
+     "nat": "GER",
+     "bib": 16,
+     "behind": "+1:03"
+    },
+    {
+     "name": "Fabien CLAUDE",
+     "nat": "FRA",
+     "bib": 17,
+     "behind": "+1:12"
+    },
+    {
+     "name": "Sebastian STALDER",
+     "nat": "SUI",
+     "bib": 18,
+     "behind": "+1:13"
+    },
+    {
+     "name": "Gaetan PATUREL",
+     "nat": "FRA",
+     "bib": 19,
+     "behind": "+1:16"
+    },
+    {
+     "name": "Thierry LANGER",
+     "nat": "BEL",
+     "bib": 20,
+     "behind": "+1:17"
+    },
+    {
+     "name": "Lovro PLANKO",
+     "nat": "SLO",
+     "bib": 21,
+     "behind": "+1:18"
+    },
+    {
+     "name": "Sebastian SAMUELSSON",
+     "nat": "SWE",
+     "bib": 22,
+     "behind": "+1:20"
+    },
+    {
+     "name": "Fabian MUELLAUER",
+     "nat": "AUT",
+     "bib": 23,
+     "behind": "+1:22"
+    },
+    {
+     "name": "Oscar LOMBARDOT",
+     "nat": "FRA",
+     "bib": 24,
+     "behind": "+1:23"
+    },
+    {
+     "name": "Vitezslav HORNIG",
+     "nat": "CZE",
+     "bib": 25,
+     "behind": "+1:25"
+    },
+    {
+     "name": "Maxime GERMAIN",
+     "nat": "USA",
+     "bib": 26,
+     "behind": "+1:26"
+    },
+    {
+     "name": "Elia ZENI",
+     "nat": "ITA",
+     "bib": 27,
+     "behind": "+1:26"
+    },
+    {
+     "name": "Michal KRCMAR",
+     "nat": "CZE",
+     "bib": 28,
+     "behind": "+1:27"
+    },
+    {
+     "name": "Vetle Sjaastad CHRISTIANSEN",
+     "nat": "NOR",
+     "bib": 29,
+     "behind": "+1:27"
+    },
+    {
+     "name": "Tommaso GIACOMEL",
+     "nat": "ITA",
+     "bib": 30,
+     "behind": "+1:27"
+    },
+    {
+     "name": "Martin PONSILUOMA",
+     "nat": "SWE",
+     "bib": 31,
+     "behind": "+1:28"
+    },
+    {
+     "name": "Florent CLAUDE",
+     "nat": "BEL",
+     "bib": 32,
+     "behind": "+1:30"
+    },
+    {
+     "name": "Didier BIONAZ",
+     "nat": "ITA",
+     "bib": 33,
+     "behind": "+1:32"
+    },
+    {
+     "name": "Vladislav KIREYEV",
+     "nat": "KAZ",
+     "bib": 34,
+     "behind": "+1:32"
+    },
+    {
+     "name": "Niklas HARTWEG",
+     "nat": "SUI",
+     "bib": 35,
+     "behind": "+1:32"
+    },
+    {
+     "name": "Vitalii MANDZYN",
+     "nat": "UKR",
+     "bib": 36,
+     "behind": "+1:32"
+    },
+    {
+     "name": "Fabian KASKEL",
+     "nat": "GER",
+     "bib": 37,
+     "behind": "+1:35"
+    },
+    {
+     "name": "Tuomas HARJULA",
+     "nat": "FIN",
+     "bib": 38,
+     "behind": "+1:38"
+    },
+    {
+     "name": "Joscha BURKHALTER",
+     "nat": "SUI",
+     "bib": 39,
+     "behind": "+1:38"
+    },
+    {
+     "name": "Jonas MARECEK",
+     "nat": "CZE",
+     "bib": 40,
+     "behind": "+1:40"
+    },
+    {
+     "name": "Otto INVENIUS",
+     "nat": "FIN",
+     "bib": 41,
+     "behind": "+1:40"
+    },
+    {
+     "name": "Mark-Markos KEHVA",
+     "nat": "EST",
+     "bib": 42,
+     "behind": "+1:41"
+    },
+    {
+     "name": "Blagoy TODEV",
+     "nat": "BUL",
+     "bib": 43,
+     "behind": "+1:42"
+    },
+    {
+     "name": "Konrad BADACZ",
+     "nat": "POL",
+     "bib": 44,
+     "behind": "+1:43"
+    },
+    {
+     "name": "Mikulas KARLIK",
+     "nat": "CZE",
+     "bib": 45,
+     "behind": "+1:43"
+    },
+    {
+     "name": "Philip LINDKVIST-FLOETTEN",
+     "nat": "SWE",
+     "bib": 46,
+     "behind": "+1:43"
+    },
+    {
+     "name": "Tomas MIKYSKA",
+     "nat": "CZE",
+     "bib": 47,
+     "behind": "+1:44"
+    },
+    {
+     "name": "Asset DYUSSENOV",
+     "nat": "KAZ",
+     "bib": 48,
+     "behind": "+1:44"
+    },
+    {
+     "name": "Simon KAISER",
+     "nat": "GER",
+     "bib": 49,
+     "behind": "+1:46"
+    },
+    {
+     "name": "Jan GUNKA",
+     "nat": "POL",
+     "bib": 50,
+     "behind": "+1:48"
+    },
+    {
+     "name": "Jakov FAK",
+     "nat": "SLO",
+     "bib": 51,
+     "behind": "+1:48"
+    },
+    {
+     "name": "Jesper NELIN",
+     "nat": "SWE",
+     "bib": 52,
+     "behind": "+1:49"
+    },
+    {
+     "name": "Olli HIIDENSALO",
+     "nat": "FIN",
+     "bib": 53,
+     "behind": "+1:49"
+    },
+    {
+     "name": "Martin MATKO",
+     "nat": "SVK",
+     "bib": 54,
+     "behind": "+1:51"
+    },
+    {
+     "name": "Jacques JEFFERIES",
+     "nat": "GBR",
+     "bib": 55,
+     "behind": "+1:53"
+    },
+    {
+     "name": "Dominic UNTERWEGER",
+     "nat": "AUT",
+     "bib": 56,
+     "behind": "+1:54"
+    },
+    {
+     "name": "Dmitrii SHAMAEV",
+     "nat": "ROU",
+     "bib": 57,
+     "behind": "+1:55"
+    },
+    {
+     "name": "Andrejs RASTORGUJEVS",
+     "nat": "LAT",
+     "bib": 58,
+     "behind": "+1:59"
+    },
+    {
+     "name": "Grzegorz GALICA",
+     "nat": "POL",
+     "bib": 59,
+     "behind": "+2:00"
+    },
+    {
+     "name": "Kristo SIIMER",
+     "nat": "EST",
+     "bib": 60,
+     "behind": "+2:00"
+    }
+   ],
    "favorites": [],
    "result": [],
    "ibu": "BT2627SWRLCP02SMPU"
