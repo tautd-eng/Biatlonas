@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "updated": "2026-12-03T19:14:12Z",
+ "updated": "2026-12-04T13:35:54Z",
  "races": [
   {
    "id": "2627-KON-IN-M",
@@ -2910,7 +2910,8 @@
     {
      "name": "Lotte LIE",
      "nat": "BEL",
-     "bib": 12
+     "bib": 12,
+     "status": "DNS"
     },
     {
      "name": "Nadia MOSER",
@@ -2925,7 +2926,8 @@
     {
      "name": "Paula BOTET",
      "nat": "FRA",
-     "bib": 15
+     "bib": 15,
+     "status": "DNS"
     },
     {
      "name": "Tereza VOBORNIKOVA",
@@ -2945,7 +2947,8 @@
     {
      "name": "Natalia SIDOROWICZ",
      "nat": "POL",
-     "bib": 19
+     "bib": 19,
+     "status": "DNF"
     },
     {
      "name": "Ingrid Landmark TANDREVOLD",
@@ -3373,8 +3376,16 @@
     "Lisa VITTOZZI",
     "Marthe Krakstad JOHANSEN"
    ],
-   "result": [],
-   "ibu": "BT2627SWRLCP02SWSP"
+   "result": [
+    "Lisa VITTOZZI",
+    "Maren KIRKEEIDE",
+    "Oceane MICHELON",
+    "Karoline Offigstad KNOTTEN",
+    "Janina HETTICH-WALZ",
+    "Julia SIMON"
+   ],
+   "ibu": "BT2627SWRLCP02SWSP",
+   "ltuPlace": 98
   },
   {
    "id": "2627-HOC-SP-M",
@@ -3953,7 +3964,368 @@
    "name": "Moterų 10 km persekiojimas",
    "start": "2026-12-05T11:15:00Z",
    "team": false,
-   "startlist": [],
+   "startlist": [
+    {
+     "name": "Lisa VITTOZZI",
+     "nat": "ITA",
+     "bib": 1,
+     "behind": ""
+    },
+    {
+     "name": "Maren KIRKEEIDE",
+     "nat": "NOR",
+     "bib": 2,
+     "behind": "+0:02"
+    },
+    {
+     "name": "Oceane MICHELON",
+     "nat": "FRA",
+     "bib": 3,
+     "behind": "+0:15"
+    },
+    {
+     "name": "Karoline Offigstad KNOTTEN",
+     "nat": "NOR",
+     "bib": 4,
+     "behind": "+0:16"
+    },
+    {
+     "name": "Janina HETTICH-WALZ",
+     "nat": "GER",
+     "bib": 5,
+     "behind": "+0:33"
+    },
+    {
+     "name": "Julia SIMON",
+     "nat": "FRA",
+     "bib": 6,
+     "behind": "+0:37"
+    },
+    {
+     "name": "Anna MAGNUSSON",
+     "nat": "SWE",
+     "bib": 7,
+     "behind": "+0:47"
+    },
+    {
+     "name": "Marthe Krakstad JOHANSEN",
+     "nat": "NOR",
+     "bib": 8,
+     "behind": "+0:51"
+    },
+    {
+     "name": "Sonja LEINAMO",
+     "nat": "FIN",
+     "bib": 9,
+     "behind": "+0:51"
+    },
+    {
+     "name": "Ingrid Landmark TANDREVOLD",
+     "nat": "NOR",
+     "bib": 10,
+     "behind": "+0:52"
+    },
+    {
+     "name": "Tuuli TOMINGAS",
+     "nat": "EST",
+     "bib": 11,
+     "behind": "+1:00"
+    },
+    {
+     "name": "Monika HOJNISZ-STAREGA",
+     "nat": "POL",
+     "bib": 12,
+     "behind": "+1:02"
+    },
+    {
+     "name": "Justine BRAISAZ-BOUCHET",
+     "nat": "FRA",
+     "bib": 13,
+     "behind": "+1:06"
+    },
+    {
+     "name": "Lydia METTLER",
+     "nat": "SUI",
+     "bib": 14,
+     "behind": "+1:08"
+    },
+    {
+     "name": "Jessica JISLOVA",
+     "nat": "CZE",
+     "bib": 15,
+     "behind": "+1:09"
+    },
+    {
+     "name": "Anna-Karin HEIJDENBERG",
+     "nat": "SWE",
+     "bib": 16,
+     "behind": "+1:10"
+    },
+    {
+     "name": "Anna WEIDEL",
+     "nat": "GER",
+     "bib": 17,
+     "behind": "+1:10"
+    },
+    {
+     "name": "Gilonne GUIGONNAT",
+     "nat": "FRA",
+     "bib": 18,
+     "behind": "+1:11"
+    },
+    {
+     "name": "Joanna JAKIELA",
+     "nat": "POL",
+     "bib": 19,
+     "behind": "+1:11"
+    },
+    {
+     "name": "Aita GASPARIN",
+     "nat": "SUI",
+     "bib": 20,
+     "behind": "+1:12"
+    },
+    {
+     "name": "Lou JEANMONNOT",
+     "nat": "FRA",
+     "bib": 21,
+     "behind": "+1:12"
+    },
+    {
+     "name": "Valentina DIMITROVA",
+     "nat": "BUL",
+     "bib": 22,
+     "behind": "+1:13"
+    },
+    {
+     "name": "Venla LEHTONEN",
+     "nat": "FIN",
+     "bib": 23,
+     "behind": "+1:13"
+    },
+    {
+     "name": "Eve BOUVARD",
+     "nat": "BEL",
+     "bib": 24,
+     "behind": "+1:15"
+    },
+    {
+     "name": "Camille BENED",
+     "nat": "FRA",
+     "bib": 25,
+     "behind": "+1:16"
+    },
+    {
+     "name": "Baiba BENDIKA",
+     "nat": "LAT",
+     "bib": 26,
+     "behind": "+1:16"
+    },
+    {
+     "name": "Dunja ZDOUC",
+     "nat": "AUT",
+     "bib": 27,
+     "behind": "+1:17"
+    },
+    {
+     "name": "Johanna NORDQVIST",
+     "nat": "SWE",
+     "bib": 28,
+     "behind": "+1:17"
+    },
+    {
+     "name": "Ukaleq Astri SLETTEMARK",
+     "nat": "GRL",
+     "bib": 29,
+     "behind": "+1:20"
+    },
+    {
+     "name": "Vanessa VOIGT",
+     "nat": "GER",
+     "bib": 30,
+     "behind": "+1:22"
+    },
+    {
+     "name": "Samuela COMOLA",
+     "nat": "ITA",
+     "bib": 31,
+     "behind": "+1:22"
+    },
+    {
+     "name": "Anna ANDEXER",
+     "nat": "AUT",
+     "bib": 32,
+     "behind": "+1:31"
+    },
+    {
+     "name": "Anne DE BESCHE",
+     "nat": "DEN",
+     "bib": 33,
+     "behind": "+1:31"
+    },
+    {
+     "name": "Marlene FICHTNER",
+     "nat": "GER",
+     "bib": 34,
+     "behind": "+1:31"
+    },
+    {
+     "name": "Polona KLEMENCIC",
+     "nat": "SLO",
+     "bib": 35,
+     "behind": "+1:38"
+    },
+    {
+     "name": "Lora HRISTOVA",
+     "nat": "BUL",
+     "bib": 36,
+     "behind": "+1:39"
+    },
+    {
+     "name": "Susan KUELM",
+     "nat": "EST",
+     "bib": 37,
+     "behind": "+1:39"
+    },
+    {
+     "name": "Julia TANNHEIMER",
+     "nat": "GER",
+     "bib": 38,
+     "behind": "+1:42"
+    },
+    {
+     "name": "Regina ERMITS",
+     "nat": "EST",
+     "bib": 39,
+     "behind": "+1:46"
+    },
+    {
+     "name": "Maria REMENOVA",
+     "nat": "SVK",
+     "bib": 40,
+     "behind": "+1:49"
+    },
+    {
+     "name": "Amy BASERGA",
+     "nat": "SUI",
+     "bib": 41,
+     "behind": "+1:49"
+    },
+    {
+     "name": "Nadia MOSER",
+     "nat": "CAN",
+     "bib": 42,
+     "behind": "+1:50"
+    },
+    {
+     "name": "Tereza VOBORNIKOVA",
+     "nat": "CZE",
+     "bib": 43,
+     "behind": "+1:51"
+    },
+    {
+     "name": "Michela CARRARA",
+     "nat": "ITA",
+     "bib": 44,
+     "behind": "+1:52"
+    },
+    {
+     "name": "Olena HORODNA",
+     "nat": "UKR",
+     "bib": 45,
+     "behind": "+1:53"
+    },
+    {
+     "name": "Shawna PENDRY",
+     "nat": "GBR",
+     "bib": 46,
+     "behind": "+2:01"
+    },
+    {
+     "name": "Elvira OEBERG",
+     "nat": "SWE",
+     "bib": 47,
+     "behind": "+2:02"
+    },
+    {
+     "name": "Julia KINK",
+     "nat": "GER",
+     "bib": 48,
+     "behind": "+2:02"
+    },
+    {
+     "name": "Lucinda ANDERSON",
+     "nat": "USA",
+     "bib": 49,
+     "behind": "+2:06"
+    },
+    {
+     "name": "Deedra IRWIN",
+     "nat": "USA",
+     "bib": 50,
+     "behind": "+2:06"
+    },
+    {
+     "name": "Lena REPINC",
+     "nat": "SLO",
+     "bib": 51,
+     "behind": "+2:07"
+    },
+    {
+     "name": "Lucie CHARVATOVA",
+     "nat": "CZE",
+     "bib": 52,
+     "behind": "+2:07"
+    },
+    {
+     "name": "Hannah AUCHENTALLER",
+     "nat": "ITA",
+     "bib": 53,
+     "behind": "+2:10"
+    },
+    {
+     "name": "Lea MEIER",
+     "nat": "SUI",
+     "bib": 54,
+     "behind": "+2:11"
+    },
+    {
+     "name": "Suvi MINKKINEN",
+     "nat": "FIN",
+     "bib": 55,
+     "behind": "+2:12"
+    },
+    {
+     "name": "Chloe LEVINS",
+     "nat": "USA",
+     "bib": 56,
+     "behind": "+2:13"
+    },
+    {
+     "name": "Lucie JANDUROVA",
+     "nat": "CZE",
+     "bib": 57,
+     "behind": "+2:14"
+    },
+    {
+     "name": "Johanna SKOTTHEIM",
+     "nat": "SWE",
+     "bib": 58,
+     "behind": "+2:14"
+    },
+    {
+     "name": "Martina TRABUCCHI",
+     "nat": "ITA",
+     "bib": 59,
+     "behind": "+2:14"
+    },
+    {
+     "name": "Oleksandra MERKUSHYNA",
+     "nat": "UKR",
+     "bib": 60,
+     "behind": "+2:15"
+    }
+   ],
    "favorites": [],
    "result": [],
    "ibu": "BT2627SWRLCP02SWPU"
