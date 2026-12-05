@@ -4736,8 +4736,16 @@
     "Quentin FILLON MAILLET",
     "Emilien CLAUDE"
    ],
-   "result": [],
-   "ibu": "BT2627SWRLCP02SMPU"
+   "result": [
+    "Eric PERROT",
+    "Sturla Holm LAEGREID",
+    "Campbell WRIGHT",
+    "Emilien CLAUDE",
+    "Martin PONSILUOMA",
+    "Johan-Olav Smoerdal BOTN"
+   ],
+   "ibu": "BT2627SWRLCP02SMPU",
+   "ltuPlace": 16
   },
   {
    "id": "2627-HOC-RL-W",
@@ -4745,8 +4753,237 @@
    "name": "Moterų estafetė 4×6 km",
    "start": "2026-12-06T10:30:00Z",
    "team": true,
-   "startlist": [],
-   "favorites": [],
+   "startlist": [
+    {
+     "name": "France",
+     "nat": "FRA",
+     "bib": 1,
+     "members": [
+      "Camille BENED",
+      "Oceane MICHELON",
+      "Justine BRAISAZ-BOUCHET",
+      "Julia SIMON"
+     ]
+    },
+    {
+     "name": "Sweden",
+     "nat": "SWE",
+     "bib": 2,
+     "members": [
+      "Johanna SKOTTHEIM",
+      "Anna MAGNUSSON",
+      "Anna-Karin HEIJDENBERG",
+      "Elvira OEBERG"
+     ]
+    },
+    {
+     "name": "Norway",
+     "nat": "NOR",
+     "bib": 3,
+     "members": [
+      "Marthe Krakstad JOHANSEN",
+      "Karoline Offigstad KNOTTEN",
+      "Ingrid Landmark TANDREVOLD",
+      "Maren KIRKEEIDE"
+     ]
+    },
+    {
+     "name": "Italy",
+     "nat": "ITA",
+     "bib": 4,
+     "members": [
+      "Fabiana CARPELLA",
+      "Michela CARRARA",
+      "Lisa VITTOZZI",
+      "Hannah AUCHENTALLER"
+     ]
+    },
+    {
+     "name": "Czechia",
+     "nat": "CZE",
+     "bib": 5,
+     "members": [
+      "Jessica JISLOVA",
+      "Lucie CHARVATOVA",
+      "Lucie JANDUROVA",
+      "Tereza VOBORNIKOVA"
+     ]
+    },
+    {
+     "name": "Germany",
+     "nat": "GER",
+     "bib": 6,
+     "members": [
+      "Marlene FICHTNER",
+      "Vanessa VOIGT",
+      "Julia TANNHEIMER",
+      "Janina HETTICH-WALZ"
+     ]
+    },
+    {
+     "name": "Finland",
+     "nat": "FIN",
+     "bib": 7,
+     "members": [
+      "Inka HAMALAINEN",
+      "Venla LEHTONEN",
+      "Sonja LEINAMO",
+      "Erika JANKA"
+     ]
+    },
+    {
+     "name": "Austria",
+     "nat": "AUT",
+     "bib": 8,
+     "members": [
+      "Dunja ZDOUC",
+      "Anna GANDLER",
+      "Anna JUPPE",
+      "Anna ANDEXER"
+     ]
+    },
+    {
+     "name": "Slovakia",
+     "nat": "SVK",
+     "bib": 9,
+     "members": [
+      "Ema KAPUSTOVA",
+      "Zuzana REMENOVA",
+      "Anastasiya KUZMINA",
+      "Maria REMENOVA"
+     ]
+    },
+    {
+     "name": "Switzerland",
+     "nat": "SUI",
+     "bib": 10,
+     "members": [
+      "Aita GASPARIN",
+      "Amy BASERGA",
+      "Lydia METTLER",
+      "Lea MEIER"
+     ]
+    },
+    {
+     "name": "Poland",
+     "nat": "POL",
+     "bib": 11,
+     "members": [
+      "Natalia SIDOROWICZ",
+      "Kamila ZUK",
+      "Monika HOJNISZ-STAREGA",
+      "Joanna JAKIELA"
+     ]
+    },
+    {
+     "name": "United States",
+     "nat": "USA",
+     "bib": 12,
+     "members": [
+      "Deedra IRWIN",
+      "Chloe LEVINS",
+      "Lucinda ANDERSON",
+      "Margie FREED"
+     ]
+    },
+    {
+     "name": "Slovenia",
+     "nat": "SLO",
+     "bib": 13,
+     "members": [
+      "Lena REPINC",
+      "Polona KLEMENCIC",
+      "Manca CASERMAN",
+      "Ela SEVER"
+     ]
+    },
+    {
+     "name": "Ukraine",
+     "nat": "UKR",
+     "bib": 14,
+     "members": [
+      "Olena HORODNA",
+      "Anastasiya MERKUSHYNA",
+      "Tetiana TARASIUK",
+      "Oleksandra MERKUSHYNA"
+     ]
+    },
+    {
+     "name": "Bulgaria",
+     "nat": "BUL",
+     "bib": 15,
+     "members": [
+      "Valentina DIMITROVA",
+      "Lora HRISTOVA",
+      "Milena TODOROVA",
+      "Raya ADZHAMOVA"
+     ]
+    },
+    {
+     "name": "Estonia",
+     "nat": "EST",
+     "bib": 16,
+     "members": [
+      "Susan KUELM",
+      "Regina ERMITS",
+      "Tuuli TOMINGAS",
+      "Hanna-Brita KAASIK"
+     ]
+    },
+    {
+     "name": "Latvia",
+     "nat": "LAT",
+     "bib": 17,
+     "members": [
+      "Elza BLEIDELE",
+      "Baiba BENDIKA",
+      "Annija SABULE",
+      "Sandra BULINA"
+     ]
+    },
+    {
+     "name": "Kazakhstan",
+     "nat": "KAZ",
+     "bib": 18,
+     "members": [
+      "Milana GENEVA",
+      "Aisha RAKISHEVA",
+      "Darya KLIMINA",
+      "Laura KINYBAYEVA"
+     ]
+    },
+    {
+     "name": "Belgium",
+     "nat": "BEL",
+     "bib": 19,
+     "members": [
+      "Maya CLOETENS",
+      "Eve BOUVARD",
+      "Lotte LIE",
+      "Marisa EMONTS"
+     ]
+    },
+    {
+     "name": "Lithuania",
+     "nat": "LTU",
+     "bib": 20,
+     "members": [
+      "Natalja KOCERGINA",
+      "Sara URUMOVA",
+      "Lidija BARAUSKIENE",
+      "Judita TRAUBAITE"
+     ]
+    }
+   ],
+   "favorites": [
+    "France",
+    "Norway",
+    "Sweden",
+    "Germany",
+    "Italy",
+    "Czechia",
+    "Switzerland"
+   ],
    "result": [],
    "ibu": "BT2627SWRLCP02SWRL"
   },
@@ -4756,8 +4993,248 @@
    "name": "Vyrų estafetė 4×7,5 km",
    "start": "2026-12-06T13:15:00Z",
    "team": true,
-   "startlist": [],
-   "favorites": [],
+   "startlist": [
+    {
+     "name": "Norway",
+     "nat": "NOR",
+     "bib": 1,
+     "members": [
+      "Martin ULDAL",
+      "Sturla Holm LAEGREID",
+      "Johan-Olav Smoerdal BOTN",
+      "Vetle Sjaastad CHRISTIANSEN"
+     ]
+    },
+    {
+     "name": "France",
+     "nat": "FRA",
+     "bib": 2,
+     "members": [
+      "Fabien CLAUDE",
+      "Quentin FILLON MAILLET",
+      "Eric PERROT",
+      "Emilien CLAUDE"
+     ]
+    },
+    {
+     "name": "Sweden",
+     "nat": "SWE",
+     "bib": 3,
+     "members": [
+      "Melker NORDGREN",
+      "Jesper NELIN",
+      "Viktor BRANDT",
+      "Martin PONSILUOMA"
+     ]
+    },
+    {
+     "name": "Germany",
+     "nat": "GER",
+     "bib": 4,
+     "members": [
+      "Justus STRELOW",
+      "Simon KAISER",
+      "Philipp NAWRATH",
+      "Philipp HORN"
+     ]
+    },
+    {
+     "name": "United States",
+     "nat": "USA",
+     "bib": 5,
+     "members": [
+      "Vincent BONACCI",
+      "Maxime GERMAIN",
+      "Vaclav CERVENKA",
+      "Campbell WRIGHT"
+     ]
+    },
+    {
+     "name": "Italy",
+     "nat": "ITA",
+     "bib": 6,
+     "members": [
+      "Nicola ROMANIN",
+      "Elia ZENI",
+      "Christoph PIRCHER",
+      "Tommaso GIACOMEL"
+     ]
+    },
+    {
+     "name": "Czechia",
+     "nat": "CZE",
+     "bib": 7,
+     "members": [
+      "Tomas MIKYSKA",
+      "Vitezslav HORNIG",
+      "Mikulas KARLIK",
+      "Michal KRCMAR"
+     ]
+    },
+    {
+     "name": "Estonia",
+     "nat": "EST",
+     "bib": 8,
+     "members": [
+      "Rene ZAHKNA",
+      "Kristo SIIMER",
+      "Mark-Markos KEHVA",
+      "Karl Rasmus TIISLAR"
+     ]
+    },
+    {
+     "name": "Finland",
+     "nat": "FIN",
+     "bib": 9,
+     "members": [
+      "Arttu HEIKKINEN",
+      "Tuomas HARJULA",
+      "Olli HIIDENSALO",
+      "Otto INVENIUS"
+     ]
+    },
+    {
+     "name": "Ukraine",
+     "nat": "UKR",
+     "bib": 10,
+     "members": [
+      "Bohdan BORKOVSKYI",
+      "Vitalii MANDZYN",
+      "Anton DUDCHENKO",
+      "Dmytro PIDRUCHNYI"
+     ]
+    },
+    {
+     "name": "Switzerland",
+     "nat": "SUI",
+     "bib": 11,
+     "members": [
+      "James PACAL",
+      "Niklas HARTWEG",
+      "Sebastian STALDER",
+      "Joscha BURKHALTER"
+     ]
+    },
+    {
+     "name": "Slovenia",
+     "nat": "SLO",
+     "bib": 12,
+     "members": [
+      "Miha DOVZAN",
+      "Lovro PLANKO",
+      "Jakov FAK",
+      "Ruj GROSELJ SIMIC"
+     ]
+    },
+    {
+     "name": "Poland",
+     "nat": "POL",
+     "bib": 13,
+     "members": [
+      "Konrad BADACZ",
+      "Jan GUNKA",
+      "Grzegorz GALICA",
+      "Marcin ZAWOL"
+     ]
+    },
+    {
+     "name": "Kazakhstan",
+     "nat": "KAZ",
+     "bib": 14,
+     "members": [
+      "Vladislav KIREYEV",
+      "Asset DYUSSENOV",
+      "Kirill BAUER",
+      "Alexandr MUKHIN"
+     ]
+    },
+    {
+     "name": "Lithuania",
+     "nat": "LTU",
+     "bib": 15,
+     "members": [
+      "Nikita CIGAK",
+      "Vytautas STROLIA",
+      "Jokubas MACKINE",
+      "Maksim FOMIN"
+     ]
+    },
+    {
+     "name": "Romania",
+     "nat": "ROU",
+     "bib": 16,
+     "members": [
+      "Dmitrii SHAMAEV",
+      "George COLTEA",
+      "Cornel PUCHIANU",
+      "Horia URS"
+     ]
+    },
+    {
+     "name": "Belgium",
+     "nat": "BEL",
+     "bib": 17,
+     "members": [
+      "Florent CLAUDE",
+      "Thierry LANGER",
+      "Marek MACKELS",
+      "Sam PARMANTIER"
+     ]
+    },
+    {
+     "name": "Austria",
+     "nat": "AUT",
+     "bib": 18,
+     "members": [
+      "Dominic UNTERWEGER",
+      "Magnus OBERHAUSER",
+      "Fredrik MUEHLBACHER",
+      "Lukas HASLINGER"
+     ]
+    },
+    {
+     "name": "Bulgaria",
+     "nat": "BUL",
+     "bib": 19,
+     "members": [
+      "Konstantin VASILEV",
+      "Vasil ZASHEV",
+      "Vladimir ILIEV",
+      "Georgi DZHORGOV"
+     ]
+    },
+    {
+     "name": "Latvia",
+     "nat": "LAT",
+     "bib": 20,
+     "members": [
+      "Renars BIRKENTALS",
+      "Andrejs RASTORGUJEVS",
+      "Aleksandrs PATRIJUKS",
+      "Rihards LOZBERS"
+     ]
+    },
+    {
+     "name": "Slovakia",
+     "nat": "SVK",
+     "bib": 21,
+     "members": [
+      "Jakub BORGULA",
+      "Markus SKLENARIK",
+      "Martin MATKO",
+      "Simon ADAMOV"
+     ]
+    }
+   ],
+   "favorites": [
+    "Norway",
+    "France",
+    "Sweden",
+    "Germany",
+    "United States",
+    "Italy",
+    "Czechia"
+   ],
    "result": [],
    "ibu": "BT2627SWRLCP02SMRL"
   },
@@ -5519,7 +5996,7 @@
     "4–10",
     "11 ir žemiau"
    ],
-   "answer": null,
+   "answer": "4–10",
    "points": 1
   },
   {
@@ -5530,7 +6007,7 @@
     "Taip",
     "Ne"
    ],
-   "answer": null,
+   "answer": "Taip",
    "points": 1
   },
   {
@@ -5577,6 +6054,31 @@
     "Mažiau nei 5 s",
     "5–15 s",
     "Daugiau nei 15 s"
+   ],
+   "answer": null,
+   "points": 1
+  },
+  {
+   "id": "q-2627-CP03-SWPU",
+   "raceId": "2627-CP03-SWPU",
+   "q": "Kiek baudos ratų suks persekiojimo nugalėtoja?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3 ar daugiau"
+   ],
+   "answer": null,
+   "points": 1
+  },
+  {
+   "id": "q-2627-CP03-SMPU",
+   "raceId": "2627-CP03-SMPU",
+   "q": "Kiek prancūzų bus persekiojimo top-6?",
+   "options": [
+    "0–1",
+    "2",
+    "3 ar daugiau"
    ],
    "answer": null,
    "points": 1
