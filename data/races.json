@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "updated": "2026-12-04T19:12:49Z",
+ "updated": "2026-12-05T12:31:43Z",
  "races": [
   {
    "id": "2627-KON-IN-M",
@@ -4097,7 +4097,8 @@
      "name": "Lou JEANMONNOT",
      "nat": "FRA",
      "bib": 21,
-     "behind": "+1:12"
+     "behind": "+1:12",
+     "status": "DNS"
     },
     {
      "name": "Valentina DIMITROVA",
@@ -4241,7 +4242,8 @@
      "name": "Olena HORODNA",
      "nat": "UKR",
      "bib": 45,
-     "behind": "+1:53"
+     "behind": "+1:53",
+     "status": "DNS"
     },
     {
      "name": "Shawna PENDRY",
@@ -4301,7 +4303,8 @@
      "name": "Suvi MINKKINEN",
      "nat": "FIN",
      "bib": 55,
-     "behind": "+2:12"
+     "behind": "+2:12",
+     "status": "DNS"
     },
     {
      "name": "Chloe LEVINS",
@@ -4344,8 +4347,16 @@
     "Ingrid Landmark TANDREVOLD",
     "Lou JEANMONNOT"
    ],
-   "result": [],
-   "ibu": "BT2627SWRLCP02SWPU"
+   "result": [
+    "Julia SIMON",
+    "Karoline Offigstad KNOTTEN",
+    "Janina HETTICH-WALZ",
+    "Lisa VITTOZZI",
+    "Oceane MICHELON",
+    "Anna MAGNUSSON"
+   ],
+   "ibu": "BT2627SWRLCP02SWPU",
+   "ltuPlace": "–"
   },
   {
    "id": "2627-HOC-PU-M",
