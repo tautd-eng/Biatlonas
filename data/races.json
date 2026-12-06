@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "updated": "2026-12-06T10:47:21Z",
+ "updated": "2026-12-06T16:48:22Z",
  "races": [
   {
    "id": "2627-KON-IN-M",
@@ -4984,8 +4984,16 @@
     "Czechia",
     "Switzerland"
    ],
-   "result": [],
-   "ibu": "BT2627SWRLCP02SWRL"
+   "result": [
+    "France",
+    "Norway",
+    "Sweden",
+    "Germany",
+    "Austria",
+    "Poland"
+   ],
+   "ibu": "BT2627SWRLCP02SWRL",
+   "ltuPlace": 20
   },
   {
    "id": "2627-HOC-RL-M",
@@ -5235,8 +5243,16 @@
     "Italy",
     "Czechia"
    ],
-   "result": [],
-   "ibu": "BT2627SWRLCP02SMRL"
+   "result": [
+    "Norway",
+    "Italy",
+    "Sweden",
+    "Germany",
+    "France",
+    "Finland"
+   ],
+   "ibu": "BT2627SWRLCP02SMRL",
+   "ltuPlace": 19
   },
   {
    "id": "2627-CP03-SMSP",
