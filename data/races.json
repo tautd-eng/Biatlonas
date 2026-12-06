@@ -6035,7 +6035,7 @@
     "1",
     "2 ar daugiau"
    ],
-   "answer": null,
+   "answer": "0",
    "points": 1
   },
   {
@@ -6046,7 +6046,7 @@
     "Taip",
     "Ne"
    ],
-   "answer": null,
+   "answer": "Taip",
    "points": 1
   },
   {
