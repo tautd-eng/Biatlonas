@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "updated": "2026-12-06T16:48:22Z",
+ "updated": "2026-12-09T16:30:03Z",
  "races": [
   {
    "id": "2627-KON-IN-M",
@@ -5272,7 +5272,518 @@
    "name": "Moterų 7,5 km sprintas",
    "start": "2026-12-10T13:15:00Z",
    "team": false,
-   "startlist": [],
+   "startlist": [
+    {
+     "name": "Baiba BENDIKA",
+     "nat": "LAT",
+     "bib": 1
+    },
+    {
+     "name": "Anika KOZICA",
+     "nat": "CRO",
+     "bib": 2
+    },
+    {
+     "name": "Samuela COMOLA",
+     "nat": "ITA",
+     "bib": 3
+    },
+    {
+     "name": "Khrystyna DMYTRENKO",
+     "nat": "UKR",
+     "bib": 4
+    },
+    {
+     "name": "Marlene FICHTNER",
+     "nat": "GER",
+     "bib": 5
+    },
+    {
+     "name": "Guro YTTERHUS",
+     "nat": "NOR",
+     "bib": 6
+    },
+    {
+     "name": "Lea MEIER",
+     "nat": "SUI",
+     "bib": 7
+    },
+    {
+     "name": "Lena REPINC",
+     "nat": "SLO",
+     "bib": 8
+    },
+    {
+     "name": "Margie FREED",
+     "nat": "USA",
+     "bib": 9
+    },
+    {
+     "name": "Sara ANDERSSON",
+     "nat": "SWE",
+     "bib": 10
+    },
+    {
+     "name": "Heda MIKOLASOVA",
+     "nat": "CZE",
+     "bib": 11
+    },
+    {
+     "name": "Anastasiya KUZMINA",
+     "nat": "SVK",
+     "bib": 12
+    },
+    {
+     "name": "Anna GANDLER",
+     "nat": "AUT",
+     "bib": 13
+    },
+    {
+     "name": "Erika JANKA",
+     "nat": "FIN",
+     "bib": 14
+    },
+    {
+     "name": "Judita TRAUBAITE",
+     "nat": "LTU",
+     "bib": 15
+    },
+    {
+     "name": "Anna-Karin HEIJDENBERG",
+     "nat": "SWE",
+     "bib": 16
+    },
+    {
+     "name": "Valentina DIMITROVA",
+     "nat": "BUL",
+     "bib": 17
+    },
+    {
+     "name": "Tuuli TOMINGAS",
+     "nat": "EST",
+     "bib": 18
+    },
+    {
+     "name": "Suvi MINKKINEN",
+     "nat": "FIN",
+     "bib": 19
+    },
+    {
+     "name": "Dunja ZDOUC",
+     "nat": "AUT",
+     "bib": 20
+    },
+    {
+     "name": "Lydia METTLER",
+     "nat": "SUI",
+     "bib": 21
+    },
+    {
+     "name": "Tereza VOBORNIKOVA",
+     "nat": "CZE",
+     "bib": 22
+    },
+    {
+     "name": "Lucinda ANDERSON",
+     "nat": "USA",
+     "bib": 23
+    },
+    {
+     "name": "Ella HALVARSSON",
+     "nat": "SWE",
+     "bib": 24
+    },
+    {
+     "name": "Anne DE BESCHE",
+     "nat": "DEN",
+     "bib": 25
+    },
+    {
+     "name": "Anna ANDEXER",
+     "nat": "AUT",
+     "bib": 26
+    },
+    {
+     "name": "Milena TODOROVA",
+     "nat": "BUL",
+     "bib": 27
+    },
+    {
+     "name": "Monika HOJNISZ-STAREGA",
+     "nat": "POL",
+     "bib": 28
+    },
+    {
+     "name": "Regina ERMITS",
+     "nat": "EST",
+     "bib": 29
+    },
+    {
+     "name": "Amy BASERGA",
+     "nat": "SUI",
+     "bib": 30
+    },
+    {
+     "name": "Johanna SKOTTHEIM",
+     "nat": "SWE",
+     "bib": 31
+    },
+    {
+     "name": "Joanna JAKIELA",
+     "nat": "POL",
+     "bib": 32
+    },
+    {
+     "name": "Natalia SIDOROWICZ",
+     "nat": "POL",
+     "bib": 33
+    },
+    {
+     "name": "Juni ARNEKLEIV",
+     "nat": "NOR",
+     "bib": 34
+    },
+    {
+     "name": "Lora HRISTOVA",
+     "nat": "BUL",
+     "bib": 35
+    },
+    {
+     "name": "Lou JEANMONNOT",
+     "nat": "FRA",
+     "bib": 36
+    },
+    {
+     "name": "Anna JUPPE",
+     "nat": "AUT",
+     "bib": 37
+    },
+    {
+     "name": "Aita GASPARIN",
+     "nat": "SUI",
+     "bib": 38
+    },
+    {
+     "name": "Maria REMENOVA",
+     "nat": "SVK",
+     "bib": 39
+    },
+    {
+     "name": "Fabiana CARPELLA",
+     "nat": "ITA",
+     "bib": 40
+    },
+    {
+     "name": "Lotte LIE",
+     "nat": "BEL",
+     "bib": 41
+    },
+    {
+     "name": "Karoline Offigstad KNOTTEN",
+     "nat": "NOR",
+     "bib": 42
+    },
+    {
+     "name": "Jessica JISLOVA",
+     "nat": "CZE",
+     "bib": 43
+    },
+    {
+     "name": "Marthe Krakstad JOHANSEN",
+     "nat": "NOR",
+     "bib": 44
+    },
+    {
+     "name": "Nadia MOSER",
+     "nat": "CAN",
+     "bib": 45
+    },
+    {
+     "name": "Elvira OEBERG",
+     "nat": "SWE",
+     "bib": 46
+    },
+    {
+     "name": "Martina TRABUCCHI",
+     "nat": "ITA",
+     "bib": 47
+    },
+    {
+     "name": "Lisa VITTOZZI",
+     "nat": "ITA",
+     "bib": 48
+    },
+    {
+     "name": "Sophie CHAUVEAU",
+     "nat": "FRA",
+     "bib": 49
+    },
+    {
+     "name": "Justine BRAISAZ-BOUCHET",
+     "nat": "FRA",
+     "bib": 50
+    },
+    {
+     "name": "Alina STREMOUS",
+     "nat": "MDA",
+     "bib": 51
+    },
+    {
+     "name": "Maren KIRKEEIDE",
+     "nat": "NOR",
+     "bib": 52
+    },
+    {
+     "name": "Anna WEIDEL",
+     "nat": "GER",
+     "bib": 53
+    },
+    {
+     "name": "Sonja LEINAMO",
+     "nat": "FIN",
+     "bib": 54
+    },
+    {
+     "name": "Daryna CHALYK",
+     "nat": "UKR",
+     "bib": 55
+    },
+    {
+     "name": "Julia TANNHEIMER",
+     "nat": "GER",
+     "bib": 56
+    },
+    {
+     "name": "Elza BLEIDELE",
+     "nat": "LAT",
+     "bib": 57
+    },
+    {
+     "name": "Gilonne GUIGONNAT",
+     "nat": "FRA",
+     "bib": 58
+    },
+    {
+     "name": "Lucie CHARVATOVA",
+     "nat": "CZE",
+     "bib": 59
+    },
+    {
+     "name": "Kamila ZUK",
+     "nat": "POL",
+     "bib": 60
+    },
+    {
+     "name": "Julia KINK",
+     "nat": "GER",
+     "bib": 61
+    },
+    {
+     "name": "Julia SIMON",
+     "nat": "FRA",
+     "bib": 62
+    },
+    {
+     "name": "Deedra IRWIN",
+     "nat": "USA",
+     "bib": 63
+    },
+    {
+     "name": "Ingrid Landmark TANDREVOLD",
+     "nat": "NOR",
+     "bib": 64
+    },
+    {
+     "name": "Tereza VINKLARKOVA",
+     "nat": "CZE",
+     "bib": 65
+    },
+    {
+     "name": "Oceane MICHELON",
+     "nat": "FRA",
+     "bib": 66
+    },
+    {
+     "name": "Venla LEHTONEN",
+     "nat": "FIN",
+     "bib": 67
+    },
+    {
+     "name": "Janina HETTICH-WALZ",
+     "nat": "GER",
+     "bib": 68
+    },
+    {
+     "name": "Chloe LEVINS",
+     "nat": "USA",
+     "bib": 69
+    },
+    {
+     "name": "Pascale PARADIS",
+     "nat": "CAN",
+     "bib": 70
+    },
+    {
+     "name": "Zuzana REMENOVA",
+     "nat": "SVK",
+     "bib": 71
+    },
+    {
+     "name": "Lea ROTHSCHOPF",
+     "nat": "AUT",
+     "bib": 72
+    },
+    {
+     "name": "Tetiana TARASIUK",
+     "nat": "UKR",
+     "bib": 73
+    },
+    {
+     "name": "Lena HAECKI-GROSS",
+     "nat": "SUI",
+     "bib": 74
+    },
+    {
+     "name": "Annija SABULE",
+     "nat": "LAT",
+     "bib": 75
+    },
+    {
+     "name": "Michela CARRARA",
+     "nat": "ITA",
+     "bib": 76
+    },
+    {
+     "name": "Johanna NORDQVIST",
+     "nat": "SWE",
+     "bib": 77
+    },
+    {
+     "name": "Maria ZDRAVKOVA",
+     "nat": "BUL",
+     "bib": 78
+    },
+    {
+     "name": "Sophia SCHNEIDER",
+     "nat": "GER",
+     "bib": 79
+    },
+    {
+     "name": "Ekaterina AVVAKUMOVA",
+     "nat": "KOR",
+     "bib": 80
+    },
+    {
+     "name": "Arina KRYUKOVA",
+     "nat": "KAZ",
+     "bib": 81
+    },
+    {
+     "name": "Ukaleq Astri SLETTEMARK",
+     "nat": "GRL",
+     "bib": 82
+    },
+    {
+     "name": "Konstantina CHARALAMPIDOU",
+     "nat": "GRE",
+     "bib": 83
+    },
+    {
+     "name": "Sara PACEROVA",
+     "nat": "SVK",
+     "bib": 84
+    },
+    {
+     "name": "Marisa EMONTS",
+     "nat": "BEL",
+     "bib": 85
+    },
+    {
+     "name": "Manca CASERMAN",
+     "nat": "SLO",
+     "bib": 86
+    },
+    {
+     "name": "Lidija BARAUSKIENE",
+     "nat": "LTU",
+     "bib": 87
+    },
+    {
+     "name": "Daria GEMBICKA",
+     "nat": "POL",
+     "bib": 88
+    },
+    {
+     "name": "Olena HORODNA",
+     "nat": "UKR",
+     "bib": 89
+    },
+    {
+     "name": "Hanna-Brita KAASIK",
+     "nat": "EST",
+     "bib": 90
+    },
+    {
+     "name": "Noora Kaisa KERANEN",
+     "nat": "FIN",
+     "bib": 91
+    },
+    {
+     "name": "Chloe DUPONT",
+     "nat": "GBR",
+     "bib": 92
+    },
+    {
+     "name": "Gillian GOWLING",
+     "nat": "CAN",
+     "bib": 93
+    },
+    {
+     "name": "Milana GENEVA",
+     "nat": "KAZ",
+     "bib": 94
+    },
+    {
+     "name": "Ela SEVER",
+     "nat": "SLO",
+     "bib": 95
+    },
+    {
+     "name": "Jumi JUNG",
+     "nat": "KOR",
+     "bib": 96
+    },
+    {
+     "name": "Eve BOUVARD",
+     "nat": "BEL",
+     "bib": 97
+    },
+    {
+     "name": "Ema CHLEPKOVA",
+     "nat": "CAN",
+     "bib": 98
+    },
+    {
+     "name": "Aisha RAKISHEVA",
+     "nat": "KAZ",
+     "bib": 99
+    },
+    {
+     "name": "Shawna PENDRY",
+     "nat": "GBR",
+     "bib": 100
+    },
+    {
+     "name": "Darya DOLIDOVICH",
+     "nat": "BRT",
+     "bib": 101
+    },
+    {
+     "name": "Natalja KOCERGINA",
+     "nat": "LTU",
+     "bib": 102
+    }
+   ],
    "favorites": [],
    "result": []
   },
