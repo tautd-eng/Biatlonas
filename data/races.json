@@ -5788,7 +5788,16 @@
      "bib": 105
     }
    ],
-   "favorites": [],
+   "favorites": [
+    "Eric PERROT",
+    "Sturla Holm LAEGREID",
+    "Campbell WRIGHT",
+    "Einar HEDEGART",
+    "Johan-Olav Smoerdal BOTN",
+    "Philipp NAWRATH",
+    "Martin ULDAL",
+    "Quentin FILLON MAILLET"
+   ],
    "result": []
   },
   {
@@ -6713,7 +6722,16 @@
      "behind": "+2:12"
     }
    ],
-   "favorites": [],
+   "favorites": [
+    "Elvira OEBERG",
+    "Lisa VITTOZZI",
+    "Maren KIRKEEIDE",
+    "Karoline Offigstad KNOTTEN",
+    "Oceane MICHELON",
+    "Julia SIMON",
+    "Julia KINK",
+    "Lou JEANMONNOT"
+   ],
    "result": []
   },
   {
@@ -7652,7 +7670,7 @@
     "61–80",
     "81 ar žemiau / nefinišuos"
    ],
-   "answer": null,
+   "answer": "61–80",
    "points": 1
   },
   {
