@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "updated": "2026-12-12T15:11:13Z",
+ "updated": "2026-12-12T18:01:27Z",
  "races": [
   {
    "id": "2627-KON-IN-M",
@@ -6738,8 +6738,8 @@
    "result": [
     "Sturla Holm LAEGREID",
     "Tommaso GIACOMEL",
-    "Eric PERROT",
     "Sebastian SAMUELSSON",
+    "Eric PERROT",
     "Martin PONSILUOMA",
     "Johan-Olav Smoerdal BOTN"
    ],
@@ -7159,23 +7159,23 @@
      "bib": 3
     },
     {
-     "name": "Philipp NAWRATH",
-     "nat": "GER",
-     "bib": 4
-    },
-    {
      "name": "Johan-Olav Smoerdal BOTN",
      "nat": "NOR",
-     "bib": 5
-    },
-    {
-     "name": "Justus STRELOW",
-     "nat": "GER",
-     "bib": 6
+     "bib": 4
     },
     {
      "name": "Sebastian SAMUELSSON",
      "nat": "SWE",
+     "bib": 5
+    },
+    {
+     "name": "Philipp NAWRATH",
+     "nat": "GER",
+     "bib": 6
+    },
+    {
+     "name": "Justus STRELOW",
+     "nat": "GER",
      "bib": 7
     },
     {
@@ -7189,48 +7189,48 @@
      "bib": 9
     },
     {
-     "name": "Philipp HORN",
-     "nat": "GER",
-     "bib": 10
-    },
-    {
      "name": "Vetle Sjaastad CHRISTIANSEN",
      "nat": "NOR",
-     "bib": 11
-    },
-    {
-     "name": "Einar HEDEGART",
-     "nat": "NOR",
-     "bib": 12
-    },
-    {
-     "name": "Oscar LOMBARDOT",
-     "nat": "FRA",
-     "bib": 13
+     "bib": 10
     },
     {
      "name": "Martin PONSILUOMA",
      "nat": "SWE",
-     "bib": 14
-    },
-    {
-     "name": "Gaetan PATUREL",
-     "nat": "FRA",
-     "bib": 15
-    },
-    {
-     "name": "Viktor BRANDT",
-     "nat": "SWE",
-     "bib": 16
-    },
-    {
-     "name": "Isak Leknes FREY",
-     "nat": "NOR",
-     "bib": 17
+     "bib": 11
     },
     {
      "name": "Tommaso GIACOMEL",
      "nat": "ITA",
+     "bib": 12
+    },
+    {
+     "name": "Philipp HORN",
+     "nat": "GER",
+     "bib": 13
+    },
+    {
+     "name": "Einar HEDEGART",
+     "nat": "NOR",
+     "bib": 14
+    },
+    {
+     "name": "Oscar LOMBARDOT",
+     "nat": "FRA",
+     "bib": 15
+    },
+    {
+     "name": "Isak Leknes FREY",
+     "nat": "NOR",
+     "bib": 16
+    },
+    {
+     "name": "Viktor BRANDT",
+     "nat": "SWE",
+     "bib": 17
+    },
+    {
+     "name": "Gaetan PATUREL",
+     "nat": "FRA",
      "bib": 18
     },
     {
@@ -7254,54 +7254,60 @@
      "bib": 22
     },
     {
-     "name": "Renars BIRKENTALS",
-     "nat": "LAT",
+     "name": "Sebastian STALDER",
+     "nat": "SUI",
      "bib": 23
     },
     {
-     "name": "Sebastian STALDER",
-     "nat": "SUI",
+     "name": "Renars BIRKENTALS",
+     "nat": "LAT",
      "bib": 24
-    },
-    {
-     "name": "Olli HIIDENSALO",
-     "nat": "FIN",
-     "bib": 25
-    },
-    {
-     "name": "Grzegorz GALICA",
-     "nat": "POL",
-     "bib": 26
-    },
-    {
-     "name": "Joscha BURKHALTER",
-     "nat": "SUI",
-     "bib": 27
-    },
-    {
-     "name": "Vitalii MANDZYN",
-     "nat": "UKR",
-     "bib": 28
-    },
-    {
-     "name": "Roman REES",
-     "nat": "GER",
-     "bib": 29
     },
     {
      "name": "Dmytro PIDRUCHNYI",
      "nat": "UKR",
-     "bib": 30
+     "bib": 25
     },
     {
-     "name": "Tero SEPPALA",
-     "nat": "FIN",
-     "bib": null,
-     "status": "RES"
+     "name": "Vitalii MANDZYN",
+     "nat": "UKR",
+     "bib": 26
     },
     {
      "name": "Vladislav KIREYEV",
      "nat": "KAZ",
+     "bib": 27
+    },
+    {
+     "name": "Nicola ROMANIN",
+     "nat": "ITA",
+     "bib": 28
+    },
+    {
+     "name": "Grzegorz GALICA",
+     "nat": "POL",
+     "bib": 29
+    },
+    {
+     "name": "Olli HIIDENSALO",
+     "nat": "FIN",
+     "bib": 30
+    },
+    {
+     "name": "Joscha BURKHALTER",
+     "nat": "SUI",
+     "bib": null,
+     "status": "RES"
+    },
+    {
+     "name": "Mark-Markos KEHVA",
+     "nat": "EST",
+     "bib": null,
+     "status": "RES"
+    },
+    {
+     "name": "Dominic UNTERWEGER",
+     "nat": "AUT",
      "bib": null,
      "status": "RES"
     },
@@ -7312,8 +7318,13 @@
      "status": "RES"
     },
     {
-     "name": "Mark-Markos KEHVA",
-     "nat": "EST",
+     "name": "Roman REES",
+     "nat": "GER",
+     "bib": 29
+    },
+    {
+     "name": "Tero SEPPALA",
+     "nat": "FIN",
      "bib": null,
      "status": "RES"
     }
