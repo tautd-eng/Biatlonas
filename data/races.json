@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "updated": "2026-12-11T19:24:35Z",
+ "updated": "2026-12-12T15:11:13Z",
  "races": [
   {
    "id": "2627-KON-IN-M",
@@ -6685,7 +6685,8 @@
      "name": "George COLTEA",
      "nat": "ROU",
      "bib": 54,
-     "behind": "+2:10"
+     "behind": "+2:10",
+     "status": "DNS"
     },
     {
      "name": "Maxime GERMAIN",
@@ -6734,7 +6735,15 @@
     "Tommaso GIACOMEL",
     "Philipp NAWRATH"
    ],
-   "result": []
+   "result": [
+    "Sturla Holm LAEGREID",
+    "Tommaso GIACOMEL",
+    "Eric PERROT",
+    "Sebastian SAMUELSSON",
+    "Martin PONSILUOMA",
+    "Johan-Olav Smoerdal BOTN"
+   ],
+   "ltuPlace": 46
   },
   {
    "id": "2627-CP03-SWPU",
@@ -7084,7 +7093,8 @@
      "name": "Jessica JISLOVA",
      "nat": "CZE",
      "bib": 57,
-     "behind": "+2:11"
+     "behind": "+2:11",
+     "status": "DNS"
     },
     {
      "name": "Lydia METTLER",
@@ -7115,7 +7125,15 @@
     "Julia KINK",
     "Lou JEANMONNOT"
    ],
-   "result": []
+   "result": [
+    "Maren KIRKEEIDE",
+    "Elvira OEBERG",
+    "Oceane MICHELON",
+    "Lisa VITTOZZI",
+    "Lou JEANMONNOT",
+    "Karoline Offigstad KNOTTEN"
+   ],
+   "ltuPlace": "–"
   },
   {
    "id": "2627-CP03-SMMS",
@@ -7331,27 +7349,27 @@
      "bib": 2
     },
     {
-     "name": "Karoline Offigstad KNOTTEN",
-     "nat": "NOR",
+     "name": "Oceane MICHELON",
+     "nat": "FRA",
      "bib": 3
     },
     {
-     "name": "Oceane MICHELON",
-     "nat": "FRA",
+     "name": "Karoline Offigstad KNOTTEN",
+     "nat": "NOR",
      "bib": 4
+    },
+    {
+     "name": "Maren KIRKEEIDE",
+     "nat": "NOR",
+     "bib": 5
     },
     {
      "name": "Julia SIMON",
      "nat": "FRA",
-     "bib": 5
-    },
-    {
-     "name": "Marthe Krakstad JOHANSEN",
-     "nat": "NOR",
      "bib": 6
     },
     {
-     "name": "Maren KIRKEEIDE",
+     "name": "Marthe Krakstad JOHANSEN",
      "nat": "NOR",
      "bib": 7
     },
@@ -7361,58 +7379,58 @@
      "bib": 8
     },
     {
-     "name": "Janina HETTICH-WALZ",
-     "nat": "GER",
+     "name": "Justine BRAISAZ-BOUCHET",
+     "nat": "FRA",
      "bib": 9
     },
     {
-     "name": "Justine BRAISAZ-BOUCHET",
-     "nat": "FRA",
+     "name": "Janina HETTICH-WALZ",
+     "nat": "GER",
      "bib": 10
-    },
-    {
-     "name": "Gilonne GUIGONNAT",
-     "nat": "FRA",
-     "bib": 11
     },
     {
      "name": "Lou JEANMONNOT",
      "nat": "FRA",
-     "bib": 12
+     "bib": 11
     },
     {
-     "name": "Kamila ZUK",
-     "nat": "POL",
-     "bib": 13
+     "name": "Gilonne GUIGONNAT",
+     "nat": "FRA",
+     "bib": 12
     },
     {
      "name": "Aita GASPARIN",
      "nat": "SUI",
+     "bib": 13
+    },
+    {
+     "name": "Kamila ZUK",
+     "nat": "POL",
      "bib": 14
+    },
+    {
+     "name": "Juni ARNEKLEIV",
+     "nat": "NOR",
+     "bib": 15
     },
     {
      "name": "Dunja ZDOUC",
      "nat": "AUT",
-     "bib": 15
+     "bib": 16
+    },
+    {
+     "name": "Tereza VOBORNIKOVA",
+     "nat": "CZE",
+     "bib": 17
     },
     {
      "name": "Ingrid Landmark TANDREVOLD",
      "nat": "NOR",
-     "bib": 16
-    },
-    {
-     "name": "Julia TANNHEIMER",
-     "nat": "GER",
-     "bib": 17
-    },
-    {
-     "name": "Anna-Karin HEIJDENBERG",
-     "nat": "SWE",
      "bib": 18
     },
     {
-     "name": "Joanna JAKIELA",
-     "nat": "POL",
+     "name": "Amy BASERGA",
+     "nat": "SUI",
      "bib": 19
     },
     {
@@ -7426,49 +7444,83 @@
      "bib": 21
     },
     {
-     "name": "Lora HRISTOVA",
-     "nat": "BUL",
-     "bib": 22
-    },
-    {
-     "name": "Baiba BENDIKA",
-     "nat": "LAT",
-     "bib": 23
-    },
-    {
-     "name": "Amy BASERGA",
-     "nat": "SUI",
-     "bib": 24
-    },
-    {
-     "name": "Juni ARNEKLEIV",
-     "nat": "NOR",
-     "bib": 25
-    },
-    {
-     "name": "Lea MEIER",
-     "nat": "SUI",
-     "bib": 26
-    },
-    {
-     "name": "Milena TODOROVA",
-     "nat": "BUL",
-     "bib": 27
-    },
-    {
      "name": "Marlene FICHTNER",
      "nat": "GER",
-     "bib": 28
-    },
-    {
-     "name": "Tereza VOBORNIKOVA",
-     "nat": "CZE",
-     "bib": 29
+     "bib": 22
     },
     {
      "name": "Maria ZDRAVKOVA",
      "nat": "BUL",
+     "bib": 23
+    },
+    {
+     "name": "Lea MEIER",
+     "nat": "SUI",
+     "bib": 24
+    },
+    {
+     "name": "Lotte LIE",
+     "nat": "BEL",
+     "bib": 25
+    },
+    {
+     "name": "Milena TODOROVA",
+     "nat": "BUL",
+     "bib": 26
+    },
+    {
+     "name": "Lora HRISTOVA",
+     "nat": "BUL",
+     "bib": 27
+    },
+    {
+     "name": "Sara ANDERSSON",
+     "nat": "SWE",
+     "bib": 28
+    },
+    {
+     "name": "Lucinda ANDERSON",
+     "nat": "USA",
+     "bib": 29
+    },
+    {
+     "name": "Baiba BENDIKA",
+     "nat": "LAT",
      "bib": 30
+    },
+    {
+     "name": "Anna ANDEXER",
+     "nat": "AUT",
+     "bib": null,
+     "status": "RES"
+    },
+    {
+     "name": "Joanna JAKIELA",
+     "nat": "POL",
+     "bib": null,
+     "status": "RES"
+    },
+    {
+     "name": "Deedra IRWIN",
+     "nat": "USA",
+     "bib": null,
+     "status": "RES"
+    },
+    {
+     "name": "Zuzana REMENOVA",
+     "nat": "SVK",
+     "bib": null,
+     "status": "RES"
+    },
+    {
+     "name": "Julia TANNHEIMER",
+     "nat": "GER",
+     "bib": 17
+    },
+    {
+     "name": "Anna-Karin HEIJDENBERG",
+     "nat": "SWE",
+     "bib": 18
     },
     {
      "name": "Pascale PARADIS",
@@ -7477,20 +7529,8 @@
      "status": "RES"
     },
     {
-     "name": "Lucinda ANDERSON",
-     "nat": "USA",
-     "bib": null,
-     "status": "RES"
-    },
-    {
      "name": "Tuuli TOMINGAS",
      "nat": "EST",
-     "bib": null,
-     "status": "RES"
-    },
-    {
-     "name": "Lotte LIE",
-     "nat": "BEL",
      "bib": null,
      "status": "RES"
     }
