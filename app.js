@@ -198,7 +198,14 @@ function renderRaces() {
     wireForms(box); tickCountdowns();
     return;
   }
-  box.innerHTML = missingBanner() + stages.map(stageCard).join("");
+  // aktyvūs/būsimi etapai viršuje (artimiausias pirmas), pasibaigę – atskiroje sekcijoje apačioje
+  const finished = st => st.races.every(r => hasResult(r) || (isLocked(r) && Date.now() - Date.parse(r.start) > 2 * 86400e3));
+  const upcoming = stages.filter(st => !finished(st));
+  const past = stages.filter(finished).reverse();
+  let html = missingBanner();
+  if (upcoming.length) html += `<div class="sec-title">⏭️ Artimiausi etapai</div>` + upcoming.map(stageCard).join("");
+  if (past.length) html += `<details class="past-stages"${upcoming.length ? "" : " open"}><summary>✅ Pasibaigę etapai (${past.length})</summary>${past.map(stageCard).join("")}</details>`;
+  box.innerHTML = html;
   tickCountdowns();
 }
 
