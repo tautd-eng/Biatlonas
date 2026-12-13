@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "updated": "2026-12-13T12:35:36Z",
+ "updated": "2026-12-13T14:45:01Z",
  "races": [
   {
    "id": "2627-KON-IN-M",
@@ -7339,7 +7339,15 @@
     "Philipp NAWRATH",
     "Vetle Sjaastad CHRISTIANSEN"
    ],
-   "result": []
+   "result": [
+    "Martin ULDAL",
+    "Johan-Olav Smoerdal BOTN",
+    "Emilien CLAUDE",
+    "Campbell WRIGHT",
+    "Eric PERROT",
+    "Michal KRCMAR"
+   ],
+   "ltuPlace": "–"
   },
   {
    "id": "2627-CP03-SWMS",
