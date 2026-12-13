@@ -563,6 +563,76 @@ function startlistBlock(r, open) {
   return `<details class="startlist" data-race="${esc(r.id)}"${open ? " open" : ""}><summary>${title}</summary>${hint}${search}<div class="sl-box">${rows}</div></details>`;
 }
 
+// ===== lentelės pjūviai =====
+// rungties klasifikacija pagal IBU kodą (pvz. BT2627SWRLCP01SMSP → SM + SP)
+function raceKind(r) {
+  const code = String(r.ibu || "").slice(-4);
+  let cat = code.slice(0, 2), disc = code.slice(2);
+  if (!code) { const m = String(r.id).match(/-(IN|SI|SP|PU|MS|RL|MR|SMR)(?:-(M|W))?$/); disc = m ? m[1] : ""; cat = m && m[2] ? "S" + m[2] : "MX"; if (disc === "MR") disc = "RL"; if (disc === "SMR") disc = "SR"; }
+  const gender = cat === "SM" ? "M" : cat === "SW" ? "W" : "X";
+  const d = disc === "SI" ? "IN" : disc;
+  return { gender, disc: d, team: !!r.team };
+}
+const DISC_LT = { SP: "Sprintas", PU: "Persekiojimas", IN: "Individuali", MS: "Masinis startas", RL: "Estafetė", SR: "Single mišri" };
+const TF_DEFAULT = { type: "all", disc: "all", gender: "all", stage: "all" };
+S.tf = (() => { try { return { ...TF_DEFAULT, ...JSON.parse(localStorage.getItem("biat_tf") || "{}") }; } catch (e) { return { ...TF_DEFAULT }; } })();
+function raceParts(r, p) {
+  // taškų sudėtis: top-6, lietuvis, klausimas, kompensacija už praleistą rungtį
+  const q = bonusPoints(questionFor(r), p);
+  if (!validPick(r, p)) return { top6: 0, ltu: 0, q, miss: missPoints(r), total: raceTotal(r, p), played: false };
+  const s = score(r, pickOf(r, p));
+  return { top6: s.pts - (s.ltu || 0), ltu: s.ltu || 0, q, miss: 0, total: raceTotal(r, p), played: true,
+    exact: s.marks.filter(m => m === "exact").length, adj: s.marks.filter(m => m === "adj").length, top: s.marks.filter(m => m === "top").length };
+}
+function tfMatch(r) {
+  const k = raceKind(r), f = S.tf;
+  if (f.type === "ind" && k.team) return false;
+  if (f.type === "team" && !k.team) return false;
+  if (f.disc !== "all" && k.disc !== f.disc) return false;
+  if (f.gender !== "all" && k.gender !== f.gender) return false;
+  if (f.stage !== "all" && stageKey(r.stage) !== f.stage) return false;
+  return true;
+}
+function slicesSection(ps, doneRaces) {
+  const chips = (key, opts) => `<div class="tf-row">${opts.map(([v, l]) => `<button class="tf-chip${S.tf[key] === v ? " on" : ""}" data-k="${key}" data-v="${v}">${l}</button>`).join("")}</div>`;
+  const stagesDone = stagesList().filter(st => st.races.some(hasResult));
+  const short = n => (n.split("·").pop() || n).replace(/\s*\([A-Z]{3}\)\s*/, "").trim();
+  let h = `<div class="card tf-card"><h3 style="margin:0 0 8px">🔎 Pjūviai</h3>
+    ${chips("type", [["all", "Visos"], ["ind", "Individualios"], ["team", "Estafetės"]])}
+    ${chips("disc", [["all", "Visos rungtys"], ["SP", "Sprintas"], ["PU", "Persekiojimas"], ["IN", "Individuali"], ["MS", "Masinis startas"], ["RL", "Estafetė"], ["SR", "Single mišri"]])}
+    ${chips("gender", [["all", "Visi"], ["M", "Vyrai"], ["W", "Moterys"], ["X", "Mišrios"]])}
+    ${chips("stage", [["all", "Visi etapai"], ...stagesDone.map(st => [st.key, short(st.name)])])}`;
+  const races = doneRaces.filter(tfMatch);
+  if (!races.length) return h + `<div class="note" style="padding:8px 0">Pagal šiuos filtrus baigtų rungčių nėra.</div></div>`;
+  const rows = ps.map(p => {
+    const a = { name: p, total: 0, top6: 0, ltu: 0, q: 0, miss: 0, played: 0, wins: 0, exact: 0, adj: 0, top: 0 };
+    for (const r of races) {
+      const x = raceParts(r, p);
+      a.total += x.total; a.top6 += x.top6; a.ltu += x.ltu; a.q += x.q; a.miss += x.miss;
+      if (x.played) { a.played++; a.exact += x.exact; a.adj += x.adj; a.top += x.top; }
+      const best = Math.max(...ps.map(pp => raceTotal(r, pp)));
+      if (best > 0 && raceTotal(r, p) === best) a.wins++;
+    }
+    return a;
+  }).sort((a, b) => b.total - a.total || b.exact - a.exact);
+  h += `<div class="note" style="margin:8px 0">Baigtų rungčių pagal filtrą: <b>${races.length}</b></div>
+    <div class="mx-wrap"><table class="mx tf-t"><tr><th>#</th><th class="mx-name">Žaidėjas</th><th class="mx-tot">Viso</th><th>Top-6</th><th>🇱🇹</th><th>❓</th><th title="Kompensacija už praleistas rungtis">Praleista</th><th>Vid./rungt.</th><th>Laimėta</th><th>🎯 tiksl.</th><th>±1</th><th>top-6</th></tr>
+    ${rows.map((a, k) => `<tr><td>${k + 1}</td><td class="mx-name"><b>${esc(a.name)}</b></td><td class="mx-tot">${fmtPts(a.total)}</td><td>${fmtPts(a.top6)}</td><td>${fmtPts(a.ltu)}</td><td>${fmtPts(a.q)}</td><td>${a.miss ? fmtPts(a.miss) : "–"}</td><td>${fmtPts(a.total / races.length)}</td><td>${a.wins}</td><td>${a.exact}</td><td>${a.adj}</td><td>${a.top}</td></tr>`).join("")}
+    </table></div>`;
+  // pagal rungčių tipą (visada visi tipai, atsižvelgiant tik į lyties ir etapo filtrus)
+  const base = doneRaces.filter(r => { const k = raceKind(r); return (S.tf.gender === "all" || k.gender === S.tf.gender) && (S.tf.stage === "all" || stageKey(r.stage) === S.tf.stage); });
+  const discs = ["SP", "PU", "IN", "MS", "RL", "SR"].filter(d => base.some(r => raceKind(r).disc === d));
+  if (discs.length > 1) {
+    h += `<h4 style="margin:14px 0 6px">Pagal rungties tipą</h4><div class="mx-wrap"><table class="mx"><tr><th class="mx-name">Žaidėjas</th>${discs.map(d => `<th>${DISC_LT[d]}<div class="tf-n">${base.filter(r => raceKind(r).disc === d).length} rungt.</div></th>`).join("")}</tr>
+      ${ps.map(p => `<tr><td class="mx-name"><b>${esc(p)}</b></td>${discs.map(d => {
+        const rs = base.filter(r => raceKind(r).disc === d);
+        const vals = ps.map(pp => rs.reduce((s, r) => s + raceTotal(r, pp), 0)), v = rs.reduce((s, r) => s + raceTotal(r, p), 0);
+        return `<td class="${v > 0 && v === Math.max(...vals) ? "mx-win" : ""}">${fmtPts(v)}</td>`;
+      }).join("")}</tr>`).join("")}</table></div><div class="note" style="margin-top:6px">Auksu – daugiausiai surinkęs tame rungties tipe.</div>`;
+  }
+  return h + `</div>`;
+}
+
 function renderTable() {
   const ps = players();
   const tot = ps.map(p => ({ name: p, pts: 0, races: 0, exact: 0, adj: 0, top: 0, raceWins: 0, stageWins: 0 }));
@@ -605,17 +675,24 @@ function renderTable() {
       return `<td class="${win ? "mx-win" : ""}${x.complete ? "" : " mx-live"}">${win ? "🏆 " : ""}${fmtPts(x.pts[i])}</td>`;
     }).join("")}<td class="mx-tot">${fmtPts(t.pts)}</td></tr>`; }).join("")}
   </table></div><div class="note" style="margin-top:6px">🏆 – etapo nugalėtojas · pasvirai – etapas dar vyksta · „–“ – dar nėra rezultatų</div></div>`;
+  h += slicesSection(ps, doneRaces);
   h += `<div class="card">${ranked.map((t, k) => `<div class="lb-row"><div class="lb-pos">${k + 1}</div>
     <div class="lb-name">${esc(t.name)}<div class="lb-sub">🏆 etapų laimėta: <b>${t.stageWins}</b> · rungčių laimėta: ${t.raceWins} · ${t.races} rungt.<br>🎯 tikslūs: ${t.exact} · per vieną: ${t.adj} · top-6: ${t.top} · 🇱🇹 ${t.ltuHits || 0} · ❓ ${t.qHits || 0}</div></div>
     <div class="lb-pts">${fmtPts(t.pts)}</div></div>`).join("")}
     <div class="note" style="margin-top:6px">Lygių taškų atveju aukščiau – laimėjęs daugiau etapų, po to – daugiau tikslių pataikymų.</div></div>`;
   if (stageRows.length) {
-    h += `<div class="card"><h3 style="margin:0 0 8px">Rungtys</h3><table><tr><th>Rungtis</th>${ps.map(p => `<th style="text-align:right">${esc(p)}</th>`).join("")}</tr>`;
-    for (const r of [...doneRaces].reverse())
+    h += `<div class="card"><h3 style="margin:0 0 8px">Rungtys${JSON.stringify(S.tf) !== JSON.stringify(TF_DEFAULT) ? ' <span class="tf-n">(pagal pjūvio filtrą)</span>' : ""}</h3><table><tr><th>Rungtis</th>${ps.map(p => `<th style="text-align:right">${esc(p)}</th>`).join("")}</tr>`;
+    for (const r of [...doneRaces].filter(tfMatch).reverse())
       h += `<tr><td>${esc(r.name)}<div class="race-meta">${esc(r.stage)}${isChamp(r) ? " · ×" + fmtPts(raceMult(r)) : ""}</div></td>${ps.map(p => `<td class="pts">${fmtPts(raceTotal(r, p))}</td>`).join("")}</tr>`;
     h += `</table></div>`;
   } else h += `<div class="note" style="padding:4px">Rezultatų dar nėra – lentelė pildysis po pirmų rungčių.</div>`;
   $("#tab-table").innerHTML = h;
+  $("#tab-table").querySelectorAll(".tf-chip").forEach(b => b.onclick = () => {
+    S.tf[b.dataset.k] = b.dataset.v;
+    if (b.dataset.k === "type") { if (b.dataset.v === "ind" && ["RL", "SR"].includes(S.tf.disc)) S.tf.disc = "all"; if (b.dataset.v === "team" && !["all", "RL", "SR"].includes(S.tf.disc)) S.tf.disc = "all"; }
+    try { localStorage.setItem("biat_tf", JSON.stringify(S.tf)); } catch (e) {}
+    renderTable();
+  });
 }
 
 function renderRules() {

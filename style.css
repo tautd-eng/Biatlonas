@@ -348,3 +348,11 @@ input.combo-in.flash{animation:flashbg .8s ease-out}
 .sl-irm{display:inline-block;margin-left:6px;font-size:10px;font-weight:800;color:#fff;background:#6b7280;border-radius:4px;padding:1px 5px;vertical-align:middle}
 .sl-out .sl-name{text-decoration:line-through;color:var(--muted)}
 td .sl-irm{background:#dc2626}
+
+/* 🔎 pjūviai */
+.tf-row{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.tf-chip{border:1px solid var(--line);background:var(--input);color:var(--ink);border-radius:999px;padding:5px 12px;font:600 13px Inter,sans-serif;cursor:pointer}
+.tf-chip:hover{border-color:var(--accent)}
+.tf-chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.tf-n{font-size:11px;font-weight:400;color:var(--muted)}
+.tf-t td,.tf-t th{text-align:right}
