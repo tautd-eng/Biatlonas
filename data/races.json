@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "updated": "2026-12-13T10:49:51Z",
+ "updated": "2026-12-13T12:35:36Z",
  "races": [
   {
    "id": "2627-KON-IN-M",
@@ -7556,7 +7556,15 @@
     "Lou JEANMONNOT",
     "Marthe Krakstad JOHANSEN"
    ],
-   "result": []
+   "result": [
+    "Lou JEANMONNOT",
+    "Maren KIRKEEIDE",
+    "Amy BASERGA",
+    "Elvira OEBERG",
+    "Lisa VITTOZZI",
+    "Oceane MICHELON"
+   ],
+   "ltuPlace": "–"
   },
   {
    "id": "2627-CP04-SMSP",
