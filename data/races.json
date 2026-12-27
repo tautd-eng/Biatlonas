@@ -8415,6 +8415,18 @@
    ],
    "answer": null,
    "points": 1
+  },
+  {
+   "id": "q-2627-CP04-SWRL",
+   "raceId": "2627-CP04-SWRL",
+   "q": "Kiek baudos ratų iš viso suks moterų estafetę laimėjusi komanda?",
+   "options": [
+    "0",
+    "1",
+    "2 ar daugiau"
+   ],
+   "answer": null,
+   "points": 1
   }
  ]
 }
