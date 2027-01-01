@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "updated": "2026-12-31T19:49:51Z",
+ "updated": "2027-01-01T15:01:49Z",
  "races": [
   {
    "id": "2627-KON-IN-M",
@@ -7601,9 +7601,241 @@
    "ibu": "BT2627SWRLCP04SMRL",
    "stage": "4 etapas · Pokljuka (SLO)",
    "name": "Vyrų estafetė 4×7,5 km",
-   "start": "2027-01-02T10:25:00Z",
+   "start": "2027-01-02T10:30:00Z",
    "team": true,
-   "startlist": [],
+   "startlist": [
+    {
+     "name": "Norway",
+     "nat": "NOR",
+     "bib": 1,
+     "members": [
+      "Martin ULDAL",
+      "Sturla Holm LAEGREID",
+      "Johan-Olav Smoerdal BOTN",
+      "Vetle Sjaastad CHRISTIANSEN"
+     ]
+    },
+    {
+     "name": "Italy",
+     "nat": "ITA",
+     "bib": 2,
+     "members": [
+      "Nicola ROMANIN",
+      "Elia ZENI",
+      "Christoph PIRCHER",
+      "Tommaso GIACOMEL"
+     ]
+    },
+    {
+     "name": "Sweden",
+     "nat": "SWE",
+     "bib": 3,
+     "members": [
+      "Viktor BRANDT",
+      "Philip LINDKVIST-FLOETTEN",
+      "Martin PONSILUOMA",
+      "Sebastian SAMUELSSON"
+     ]
+    },
+    {
+     "name": "Germany",
+     "nat": "GER",
+     "bib": 4,
+     "members": [
+      "Lucas FRATZSCHER",
+      "Philipp NAWRATH",
+      "Justus STRELOW",
+      "Philipp HORN"
+     ]
+    },
+    {
+     "name": "France",
+     "nat": "FRA",
+     "bib": 5,
+     "members": [
+      "Emilien CLAUDE",
+      "Gaetan PATUREL",
+      "Oscar LOMBARDOT",
+      "Eric PERROT"
+     ]
+    },
+    {
+     "name": "Finland",
+     "nat": "FIN",
+     "bib": 6,
+     "members": [
+      "Tuomas HARJULA",
+      "Olli HIIDENSALO",
+      "Tero SEPPALA",
+      "Otto INVENIUS"
+     ]
+    },
+    {
+     "name": "United States",
+     "nat": "USA",
+     "bib": 7,
+     "members": [
+      "Vincent BONACCI",
+      "Campbell WRIGHT",
+      "Vaclav CERVENKA",
+      "Maxime GERMAIN"
+     ]
+    },
+    {
+     "name": "Poland",
+     "nat": "POL",
+     "bib": 8,
+     "members": [
+      "Konrad BADACZ",
+      "Jan GUNKA",
+      "Grzegorz GALICA",
+      "Fabian SUCHODOLSKI"
+     ]
+    },
+    {
+     "name": "Slovenia",
+     "nat": "SLO",
+     "bib": 9,
+     "members": [
+      "Miha DOVZAN",
+      "Jakov FAK",
+      "Lovro PLANKO",
+      "Ruj GROSELJ SIMIC"
+     ]
+    },
+    {
+     "name": "Switzerland",
+     "nat": "SUI",
+     "bib": 10,
+     "members": [
+      "James PACAL",
+      "Niklas HARTWEG",
+      "Sebastian STALDER",
+      "Joscha BURKHALTER"
+     ]
+    },
+    {
+     "name": "Czechia",
+     "nat": "CZE",
+     "bib": 11,
+     "members": [
+      "Tomas MIKYSKA",
+      "Vitezslav HORNIG",
+      "Jonas MARECEK",
+      "Michal KRCMAR"
+     ]
+    },
+    {
+     "name": "Estonia",
+     "nat": "EST",
+     "bib": 12,
+     "members": [
+      "Rene ZAHKNA",
+      "Kristo SIIMER",
+      "Mark-Markos KEHVA",
+      "Mehis UDAM"
+     ]
+    },
+    {
+     "name": "Austria",
+     "nat": "AUT",
+     "bib": 13,
+     "members": [
+      "Dominic UNTERWEGER",
+      "Magnus OBERHAUSER",
+      "Fredrik MUEHLBACHER",
+      "Lukas HASLINGER"
+     ]
+    },
+    {
+     "name": "Ukraine",
+     "nat": "UKR",
+     "bib": 14,
+     "members": [
+      "Dmytro PIDRUCHNYI",
+      "Taras LESIUK",
+      "Bohdan BORKOVSKYI",
+      "Vitalii MANDZYN"
+     ]
+    },
+    {
+     "name": "Bulgaria",
+     "nat": "BUL",
+     "bib": 15,
+     "members": [
+      "Konstantin VASILEV",
+      "Blagoy TODEV",
+      "Vladimir ILIEV",
+      "Georgi DZHORGOV"
+     ]
+    },
+    {
+     "name": "Latvia",
+     "nat": "LAT",
+     "bib": 16,
+     "members": [
+      "Renars BIRKENTALS",
+      "Andrejs RASTORGUJEVS",
+      "Aleksandrs PATRIJUKS",
+      "Matiss MEIRANS"
+     ]
+    },
+    {
+     "name": "Slovakia",
+     "nat": "SVK",
+     "bib": 17,
+     "members": [
+      "Jakub BORGULA",
+      "Martin MATKO",
+      "Markus SKLENARIK",
+      "Simon ADAMOV"
+     ]
+    },
+    {
+     "name": "Kazakhstan",
+     "nat": "KAZ",
+     "bib": 18,
+     "members": [
+      "Vadim KURALES",
+      "Asset DYUSSENOV",
+      "Nikita AKIMOV",
+      "Kirill BAUER"
+     ]
+    },
+    {
+     "name": "Lithuania",
+     "nat": "LTU",
+     "bib": 19,
+     "members": [
+      "Maksim FOMIN",
+      "Nikita CIGAK",
+      "Jokubas MACKINE",
+      "Darius DINDA"
+     ]
+    },
+    {
+     "name": "Belgium",
+     "nat": "BEL",
+     "bib": 20,
+     "members": [
+      "Thierry LANGER",
+      "Florent CLAUDE",
+      "Marek MACKELS",
+      "Sam PARMANTIER"
+     ]
+    },
+    {
+     "name": "Romania",
+     "nat": "ROU",
+     "bib": 21,
+     "members": [
+      "Dmitrii SHAMAEV",
+      "George COLTEA",
+      "Cornel PUCHIANU",
+      "Dragos BARBIERU"
+     ]
+    }
+   ],
    "favorites": [],
    "result": []
   },
@@ -7614,7 +7846,217 @@
    "name": "Moterų estafetė 4×6 km",
    "start": "2027-01-02T13:10:00Z",
    "team": true,
-   "startlist": [],
+   "startlist": [
+    {
+     "name": "France",
+     "nat": "FRA",
+     "bib": 1,
+     "members": [
+      "Julia SIMON",
+      "Oceane MICHELON",
+      "Justine BRAISAZ-BOUCHET",
+      "Lou JEANMONNOT"
+     ]
+    },
+    {
+     "name": "Norway",
+     "nat": "NOR",
+     "bib": 2,
+     "members": [
+      "Juni ARNEKLEIV",
+      "Ingrid Landmark TANDREVOLD",
+      "Marthe Krakstad JOHANSEN",
+      "Maren KIRKEEIDE"
+     ]
+    },
+    {
+     "name": "Sweden",
+     "nat": "SWE",
+     "bib": 3,
+     "members": [
+      "Anna MAGNUSSON",
+      "Sara ANDERSSON",
+      "Anna-Karin HEIJDENBERG",
+      "Elvira OEBERG"
+     ]
+    },
+    {
+     "name": "Germany",
+     "nat": "GER",
+     "bib": 4,
+     "members": [
+      "Marlene FICHTNER",
+      "Vanessa VOIGT",
+      "Julia KINK",
+      "Julia TANNHEIMER"
+     ]
+    },
+    {
+     "name": "Austria",
+     "nat": "AUT",
+     "bib": 5,
+     "members": [
+      "Dunja ZDOUC",
+      "Anna GANDLER",
+      "Anna JUPPE",
+      "Anna ANDEXER"
+     ]
+    },
+    {
+     "name": "Poland",
+     "nat": "POL",
+     "bib": 6,
+     "members": [
+      "Natalia SIDOROWICZ",
+      "Monika HOJNISZ-STAREGA",
+      "Kamila ZUK",
+      "Joanna JAKIELA"
+     ]
+    },
+    {
+     "name": "Czechia",
+     "nat": "CZE",
+     "bib": 7,
+     "members": [
+      "Jessica JISLOVA",
+      "Tereza VOBORNIKOVA",
+      "Heda MIKOLASOVA",
+      "Marketa DAVIDOVA"
+     ]
+    },
+    {
+     "name": "Italy",
+     "nat": "ITA",
+     "bib": 8,
+     "members": [
+      "Samuela COMOLA",
+      "Lisa VITTOZZI",
+      "Martina TRABUCCHI",
+      "Hannah AUCHENTALLER"
+     ]
+    },
+    {
+     "name": "Finland",
+     "nat": "FIN",
+     "bib": 9,
+     "members": [
+      "Suvi MINKKINEN",
+      "Venla LEHTONEN",
+      "Sonja LEINAMO",
+      "Erika JANKA"
+     ]
+    },
+    {
+     "name": "Estonia",
+     "nat": "EST",
+     "bib": 10,
+     "members": [
+      "Susan KUELM",
+      "Hanna-Brita KAASIK",
+      "Tuuli TOMINGAS",
+      "Regina ERMITS"
+     ]
+    },
+    {
+     "name": "United States",
+     "nat": "USA",
+     "bib": 11,
+     "members": [
+      "Deedra IRWIN",
+      "Lucinda ANDERSON",
+      "Chloe LEVINS",
+      "Margie FREED"
+     ]
+    },
+    {
+     "name": "Bulgaria",
+     "nat": "BUL",
+     "bib": 12,
+     "members": [
+      "Valentina DIMITROVA",
+      "Lora HRISTOVA",
+      "Milena TODOROVA",
+      "Maria ZDRAVKOVA"
+     ]
+    },
+    {
+     "name": "Ukraine",
+     "nat": "UKR",
+     "bib": 13,
+     "members": [
+      "Anastasiya MERKUSHYNA",
+      "Khrystyna DMYTRENKO",
+      "Daryna CHALYK",
+      "Oleksandra MERKUSHYNA"
+     ]
+    },
+    {
+     "name": "Switzerland",
+     "nat": "SUI",
+     "bib": 14,
+     "members": [
+      "Lena HAECKI-GROSS",
+      "Aita GASPARIN",
+      "Lea MEIER",
+      "Amy BASERGA"
+     ]
+    },
+    {
+     "name": "Slovenia",
+     "nat": "SLO",
+     "bib": 15,
+     "members": [
+      "Lena REPINC",
+      "Polona KLEMENCIC",
+      "Manca CASERMAN",
+      "Ela SEVER"
+     ]
+    },
+    {
+     "name": "Slovakia",
+     "nat": "SVK",
+     "bib": 16,
+     "members": [
+      "Ema KAPUSTOVA",
+      "Zuzana REMENOVA",
+      "Maria REMENOVA",
+      "Sara PACEROVA"
+     ]
+    },
+    {
+     "name": "Latvia",
+     "nat": "LAT",
+     "bib": 17,
+     "members": [
+      "Baiba BENDIKA",
+      "Sanita BULINA",
+      "Annija SABULE",
+      "Sandra BULINA"
+     ]
+    },
+    {
+     "name": "Kazakhstan",
+     "nat": "KAZ",
+     "bib": 18,
+     "members": [
+      "Arina KRYUKOVA",
+      "Milana GENEVA",
+      "Aisha RAKISHEVA",
+      "Kristina TITIYEVSKAYA"
+     ]
+    },
+    {
+     "name": "Lithuania",
+     "nat": "LTU",
+     "bib": 19,
+     "members": [
+      "Judita TRAUBAITE",
+      "Sara URUMOVA",
+      "Lidija BARAUSKIENE",
+      "Natalja KOCERGINA"
+     ]
+    }
+   ],
    "favorites": [],
    "result": []
   },
