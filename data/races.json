@@ -8911,6 +8911,18 @@
    ],
    "answer": null,
    "points": 1
+  },
+  {
+   "id": "q-2627-CP05-SWSP",
+   "raceId": "2627-CP05-SWSP",
+   "q": "Kiek baudos ratų suks moterų sprinto nugalėtoja?",
+   "options": [
+    "0",
+    "1",
+    "2 ar daugiau"
+   ],
+   "answer": null,
+   "points": 1
   }
  ]
 }
