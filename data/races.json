@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "updated": "2027-01-02T10:14:44Z",
+ "updated": "2027-01-02T12:39:48Z",
  "races": [
   {
    "id": "2627-KON-IN-M",
@@ -7845,7 +7845,15 @@
     "Finland",
     "United States"
    ],
-   "result": []
+   "result": [
+    "Czechia",
+    "France",
+    "Norway",
+    "Germany",
+    "Sweden",
+    "Italy"
+   ],
+   "ltuPlace": 20
   },
   {
    "id": "2627-CP04-SWRL",
